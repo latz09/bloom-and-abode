@@ -8,7 +8,7 @@ import { dummy_Blogs } from '@/data/dummy_blogs/dummy_blogs.js';
 
 export default function Home() {
 	return (
-		<main className='grid lg:gap-16 pb-40 '>
+		<main className='grid lg:gap-16 pb-24 '>
 			<div className='lg:hidden text-center bg-primary py-8'>
 				<Heading title='The Latest' />
 			</div>

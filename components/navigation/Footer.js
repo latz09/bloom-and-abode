@@ -6,11 +6,13 @@ import Socials from '../utils/Socials';
 
 const Footer = () => {
 	return (
-		<div className="py-12 bg-primary ">
+		<div className='pt-12 bg-primary '>
 			<div className='max-w-5xl mx-auto grid gap-8 place-items-center'>
 				<Branding />
 				<NavLinks />
-                <Socials />
+			</div>
+			<div className='bg-dark text-light mt-12 lg:mt-16 grid place-items-center py-6'>
+				<Socials />
 			</div>
 		</div>
 	);
@@ -20,10 +22,12 @@ export default Footer;
 
 const NavLinks = () => {
 	return (
-		<div className='flex flex-col lg:flex-row items-cener justify-between gap-4  w-full mb-4'>
+		<div className='grid grid-cols-3 gap-y-6 lg:grid-cols-6 place-items-center  w-full '>
 			{navigationLinks.map((link) => (
-				<Link key={link.id} href={link.href}>
-					<span className='lg:text-lg font-bold hover:text-dark/70 transition duration-700'>{link.title}</span>
+				<Link key={link.title} href={link.href}>
+					<span className='lg:text-lg font-bold hover:text-dark/70 transition duration-700'>
+						{link.title}
+					</span>
 				</Link>
 			))}
 		</div>
@@ -34,7 +38,11 @@ const Branding = () => {
 	return (
 		<div className='flex items-center gap-2'>
 			<Link href='/'>
-				<Image src={brandingLogo} alt='logo' className="lg:w-2/3 px-2 lg:mx-auto" />
+				<Image
+					src={brandingLogo}
+					alt='logo'
+					className='lg:w-2/3 px-2 lg:mx-auto'
+				/>
 			</Link>
 		</div>
 	);
