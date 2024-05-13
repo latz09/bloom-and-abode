@@ -2,6 +2,7 @@ import dummyItem2 from '@/public/images/dummy-data/dummy-item.jpg';
 import dummyItem from '@/public/images/dummy-data/dummy-item-2.jpg';
 import dummyBlogImage from '@/public/images/dummy-data/dummy-blog-image.webp';
 import dummyBlogImage2 from '@/public/images/dummy-data/dummy-blog-image-2.webp';
+import dummyBlogImage3 from '@/public/images/dummy-data/dummy-blog-image-3.jpg';
 
 const mainOpeningLorem =
 	'Lorem ipsum dolor sit amet, consectetur adipiscing elit , sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.';
@@ -13,6 +14,7 @@ const blurbLorem =
 
 const blogImageOne = dummyBlogImage;
 const blogImage2 = dummyBlogImage2;
+const blogImage3 = dummyBlogImage3;
 
 export const dummy_Blogs = [
 	{
@@ -67,86 +69,11 @@ export const dummy_Blogs = [
 		],
 	},
 	{
-		id: 2,
-		category: 'Home',
-		title: 'The Top 8 Unique Kitchen gadgets you never knew you needed',
-		image: blogImage2,
-		date: '2024-05-13',
-		mainOpening: mainOpeningLorem,
-		subOpening: subOpeningLorem,
-		items: [
-			{
-				title: 'The Three-Tiered Oven Rack',
-				image: dummyItem2,
-				imageCredit: 'All product Images via the respective linked source',
-				price: '$9.99',
-				blurb: blurbLorem,
-				affiliateLink: '/',
-			},
-			{
-				title: 'The Three-Tiered Oven Rack',
-				image: dummyItem2,
-				imageCredit: 'All product Images via the respective linked source',
-				price: '$9.99',
-				blurb: blurbLorem,
-				affiliateLink: '/',
-			},
-			{
-				title: 'The Three-Tiered Oven Rack',
-				image: dummyItem2,
-				imageCredit: 'All product Images via the respective linked source',
-				price: '$9.99',
-				blurb: blurbLorem,
-				affiliateLink: '/',
-			},
-			{
-				title: 'The Three-Tiered Oven Rack',
-				image: dummyItem2,
-				imageCredit: 'All product Images via the respective linked source',
-				price: '$9.99',
-				blurb: blurbLorem,
-				affiliateLink: '/',
-			},
-			{
-				title: 'The Three-Tiered Oven Rack',
-				image: dummyItem,
-				imageCredit: 'All product Images via the respective linked source',
-				price: '$9.99',
-				blurb: blurbLorem,
-				affiliateLink: '/',
-			},
-			{
-				title: 'The Three-Tiered Oven Rack',
-				image: dummyItem,
-				imageCredit: 'All product Images via the respective linked source',
-				price: '$9.99',
-				blurb: blurbLorem,
-				affiliateLink: '/',
-			},
-			{
-				title: 'The Three-Tiered Oven Rack',
-				image: dummyItem,
-				imageCredit: 'All product Images via the respective linked source',
-				price: '$9.99',
-				blurb: blurbLorem,
-				affiliateLink: '/',
-			},
-			{
-				title: 'The Three-Tiered Oven Rack',
-				image: dummyItem,
-				imageCredit: 'All product Images via the respective linked source',
-				price: '$9.99',
-				blurb: blurbLorem,
-				affiliateLink: '/',
-			},
-		],
-	},
-	{
-		id: 1,
-		category: 'Garden',
-		title: 'Top 5 Essential Tools for Modern Gardening',
-		image: blogImageOne,
-		date: '2024-05-02',
+		id: 0,
+		category: 'Parenting',
+		title: '10 Gift Ideas for New Parents',
+		image: blogImage3,
+		date: '2024-05-05',
 		mainOpening: mainOpeningLorem,
 		subOpening: subOpeningLorem,
 		items: [
@@ -388,6 +315,58 @@ export const dummy_Blogs = [
 				image: dummyItem,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$9.99',
+				blurb: blurbLorem,
+				affiliateLink: '/',
+			},
+		],
+	},
+
+	{
+		id: 0,
+		category: 'Parenting',
+		title: '10 Gift Ideas for New Parents',
+		image: blogImage3,
+		date: '2024-05-05',
+		mainOpening: mainOpeningLorem,
+		subOpening: subOpeningLorem,
+		items: [
+			{
+				title: 'Apron & Garden Glove Set',
+				image: dummyItem,
+				imageCredit: 'All product Images via the respective linked source',
+				price: '$29.99',
+				blurb: blurbLorem,
+				affiliateLink: '/',
+			},
+			{
+				title: 'Apron & Garden Glove Set',
+				image: dummyItem,
+				imageCredit: 'All product Images via the respective linked source',
+				price: '$29.99',
+				blurb: blurbLorem,
+				affiliateLink: '/',
+			},
+			{
+				title: 'Apron & Garden Glove Set',
+				image: dummyItem,
+				imageCredit: 'All product Images via the respective linked source',
+				price: '$29.99',
+				blurb: blurbLorem,
+				affiliateLink: '/',
+			},
+			{
+				title: 'Apron & Garden Glove Set',
+				image: dummyItem,
+				imageCredit: 'All product Images via the respective linked source',
+				price: '$29.99',
+				blurb: blurbLorem,
+				affiliateLink: '/',
+			},
+			{
+				title: 'Apron & Garden Glove Set',
+				image: dummyItem,
+				imageCredit: 'All product Images via the respective linked source',
+				price: '$29.99',
 				blurb: blurbLorem,
 				affiliateLink: '/',
 			},

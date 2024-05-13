@@ -3,7 +3,7 @@ import { FaLongArrowAltRight } from 'react-icons/fa';
 
 const BlogCard = ({ category, title, image }) => {
 	return (
-		<div className='grid gap-4 bg-primary pb-4 lg:pb-0 lg:bg-light'>
+		<div className='grid gap-4 bg-primary pb-4 lg:pb-0 lg:bg-light '>
 			<div className='relative'>
 				<Image
 					src={image}
