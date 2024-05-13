@@ -1,0 +1,81 @@
+import Image from 'next/image';
+import Heading from '../utils/typography';
+import ButtonLink from '../utils/ButtonLink';
+
+const BlogPostLayout = ({ data }) => {
+	return (
+		<div className='max-w-4xl mx-auto grid gap-12 pb-16'>
+			<BlogHeadiing
+				title={data.title}
+				date={data.date}
+				image={data.image}
+				category={data.category}
+			/>
+			<BlogOpening
+				mainOpening={data.mainOpening}
+				subOpening={data.subOpening}
+			/>
+			<BlogItems items={data.items} />
+		</div>
+	);
+};
+
+export default BlogPostLayout;
+
+const BlogHeadiing = ({ title, date, image, category }) => {
+	return (
+		<div className='grid gap-4 place-items-center mx-4 '>
+			<h4>{category}</h4>
+			<Heading title={title} />
+			<span className='text-xl lg:text-2xl'>{date}</span>
+			<div className='mt-4'>
+				<Image src={image} alt={title} />
+				<p className='place-self-center mt-2 text-center'>{title}</p>
+			</div>
+		</div>
+	);
+};
+
+const BlogOpening = ({ mainOpening, subOpening }) => {
+	return (
+		<div className='grid gap-4 text-darkBlog '>
+			<p className='text-lg '>{mainOpening}</p>
+			<p className='text-2xl font-bold mr-4'>{subOpening}</p>
+		</div>
+	);
+};
+
+const BlogItems = ({ items }) => {
+	return (
+		<div className='grid gap-16'>
+			{items.map((item, index) => (
+				<div key={index}>
+					<BlogItem
+						title={item.title}
+						index={index}
+						image={item.image}
+						price={item.price}
+                        blurb={item.blurb}
+					/>
+				</div>
+			))}
+		</div>
+	);
+};
+
+const BlogItem = ({ title, index, image, price, blurb }) => {
+	return (
+		<div className='py-4 border-t-2  border-primary grid place-items-center'>
+			<span className='text-7xl text-primary mb-3'>{index + 1}</span>
+			<p className="text-3xl lg:text-5xl mb-8 text-center lg:text-start">{title}</p>
+			<div className='my-4 grid lg:grid-cols-2 gap-16'>
+				<Image src={image} alt={title} className='shadow-md lg:shadow-lg shadow-primary/50' />
+				<div className='grid place-items-center gap-8'>
+					<span className="text-3xl">{price}</span>
+                    <p className="leading-8 lg:text-justify px-3 lg:px-0 text-center mb-4">{blurb}</p>
+                    <ButtonLink title='Buy Now' href={'/'} />
+				</div>
+			</div>
+		</div>
+	);
+};

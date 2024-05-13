@@ -1,8 +1,10 @@
 import Image from 'next/image';
+import Link from 'next/link';
 import { FaLongArrowAltRight } from 'react-icons/fa';
 
-const BlogCard = ({ category, title, image }) => {
+const BlogCard = ({ category, title, image,id }) => {
 	return (
+		<Link href={`/blog/${id}`}>
 		<div className='grid gap-4 bg-primary pb-4 lg:pb-0 lg:bg-light '>
 			<div className='relative'>
 				<Image
@@ -19,6 +21,7 @@ const BlogCard = ({ category, title, image }) => {
 				<h3 className='font-semibold text-xl mx-6 lg:mx-0'>{title}</h3>
 			</div>
 		</div>
+		</Link>
 	);
 };
 

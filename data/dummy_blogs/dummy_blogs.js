@@ -1,5 +1,7 @@
 import dummyItem2 from '@/public/images/dummy-data/dummy-item.jpg';
 import dummyItem from '@/public/images/dummy-data/dummy-item-2.jpg';
+import dummyItem3 from '@/public/images/dummy-data/dummy-image-3.webp';
+import dummyItem4 from '@/public/images/dummy-data/dummy-image-4.webp';
 import dummyBlogImage from '@/public/images/dummy-data/dummy-blog-image.webp';
 import dummyBlogImage2 from '@/public/images/dummy-data/dummy-blog-image-2.webp';
 import dummyBlogImage3 from '@/public/images/dummy-data/dummy-blog-image-3.jpg';
@@ -12,13 +14,15 @@ const subOpeningLorem =
 const blurbLorem =
 	'Lorem ipsum dolor sit amet, consectetur adipiscing elit. sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.';
 
+
+
 const blogImageOne = dummyBlogImage;
 const blogImage2 = dummyBlogImage2;
 const blogImage3 = dummyBlogImage3;
 
 export const dummy_Blogs = [
 	{
-		id: 1,
+		id: 0,
 		category: 'Garden',
 		title: 'Top 5 Essential Tools for Modern Gardening',
 		image: blogImageOne,
@@ -28,7 +32,7 @@ export const dummy_Blogs = [
 		items: [
 			{
 				title: 'Apron & Garden Glove Set',
-				image: dummyItem,
+				image: dummyItem3,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$29.99',
 				blurb: blurbLorem,
@@ -36,7 +40,7 @@ export const dummy_Blogs = [
 			},
 			{
 				title: 'Apron & Garden Glove Set',
-				image: dummyItem,
+				image: dummyItem3,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$29.99',
 				blurb: blurbLorem,
@@ -44,7 +48,7 @@ export const dummy_Blogs = [
 			},
 			{
 				title: 'Apron & Garden Glove Set',
-				image: dummyItem,
+				image: dummyItem3,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$29.99',
 				blurb: blurbLorem,
@@ -52,7 +56,7 @@ export const dummy_Blogs = [
 			},
 			{
 				title: 'Apron & Garden Glove Set',
-				image: dummyItem,
+				image: dummyItem3,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$29.99',
 				blurb: blurbLorem,
@@ -60,7 +64,7 @@ export const dummy_Blogs = [
 			},
 			{
 				title: 'Apron & Garden Glove Set',
-				image: dummyItem,
+				image: dummyItem3,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$29.99',
 				blurb: blurbLorem,
@@ -69,7 +73,7 @@ export const dummy_Blogs = [
 		],
 	},
 	{
-		id: 0,
+		id: 1,
 		category: 'Parenting',
 		title: '10 Gift Ideas for New Parents',
 		image: blogImage3,
@@ -78,40 +82,40 @@ export const dummy_Blogs = [
 		subOpening: subOpeningLorem,
 		items: [
 			{
-				title: 'Apron & Garden Glove Set',
-				image: dummyItem,
+				title: 'Boppy ComfyFit Adjust Baby Carrier - Heathered Gray',
+				image: dummyItem4,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$29.99',
 				blurb: blurbLorem,
 				affiliateLink: '/',
 			},
 			{
-				title: 'Apron & Garden Glove Set',
-				image: dummyItem,
+				title: 'Boppy ComfyFit Adjust Baby Carrier - Heathered Gray',
+				image: dummyItem4,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$29.99',
 				blurb: blurbLorem,
 				affiliateLink: '/',
 			},
 			{
-				title: 'Apron & Garden Glove Set',
-				image: dummyItem,
+				title: 'Boppy ComfyFit Adjust Baby Carrier - Heathered Gray',
+				image: dummyItem4,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$29.99',
 				blurb: blurbLorem,
 				affiliateLink: '/',
 			},
 			{
-				title: 'Apron & Garden Glove Set',
-				image: dummyItem,
+				title: 'Boppy ComfyFit Adjust Baby Carrier - Heathered Gray',
+				image: dummyItem4,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$29.99',
 				blurb: blurbLorem,
 				affiliateLink: '/',
 			},
 			{
-				title: 'Apron & Garden Glove Set',
-				image: dummyItem,
+				title: 'Boppy ComfyFit Adjust Baby Carrier - Heathered Gray',
+				image: dummyItem4,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$29.99',
 				blurb: blurbLorem,
@@ -130,7 +134,7 @@ export const dummy_Blogs = [
 		items: [
 			{
 				title: 'The Three-Tiered Oven Rack',
-				image: dummyItem2,
+				image: dummyItem,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$9.99',
 				blurb: blurbLorem,
@@ -138,7 +142,7 @@ export const dummy_Blogs = [
 			},
 			{
 				title: 'The Three-Tiered Oven Rack',
-				image: dummyItem2,
+				image: dummyItem,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$9.99',
 				blurb: blurbLorem,
@@ -146,7 +150,7 @@ export const dummy_Blogs = [
 			},
 			{
 				title: 'The Three-Tiered Oven Rack',
-				image: dummyItem2,
+				image: dummyItem,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$9.99',
 				blurb: blurbLorem,
@@ -154,7 +158,7 @@ export const dummy_Blogs = [
 			},
 			{
 				title: 'The Three-Tiered Oven Rack',
-				image: dummyItem2,
+				image: dummyItem,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$9.99',
 				blurb: blurbLorem,
@@ -195,7 +199,7 @@ export const dummy_Blogs = [
 		],
 	},
 	{
-		id: 1,
+		id: 3,
 		category: 'Garden',
 		title: 'Top 5 Essential Tools for Modern Gardening',
 		image: blogImageOne,
@@ -205,7 +209,7 @@ export const dummy_Blogs = [
 		items: [
 			{
 				title: 'Apron & Garden Glove Set',
-				image: dummyItem,
+				image: dummyItem3,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$29.99',
 				blurb: blurbLorem,
@@ -213,7 +217,7 @@ export const dummy_Blogs = [
 			},
 			{
 				title: 'Apron & Garden Glove Set',
-				image: dummyItem,
+				image: dummyItem3,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$29.99',
 				blurb: blurbLorem,
@@ -221,7 +225,7 @@ export const dummy_Blogs = [
 			},
 			{
 				title: 'Apron & Garden Glove Set',
-				image: dummyItem,
+				image: dummyItem3,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$29.99',
 				blurb: blurbLorem,
@@ -229,7 +233,7 @@ export const dummy_Blogs = [
 			},
 			{
 				title: 'Apron & Garden Glove Set',
-				image: dummyItem,
+				image: dummyItem3,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$29.99',
 				blurb: blurbLorem,
@@ -237,7 +241,7 @@ export const dummy_Blogs = [
 			},
 			{
 				title: 'Apron & Garden Glove Set',
-				image: dummyItem,
+				image: dummyItem3,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$29.99',
 				blurb: blurbLorem,
@@ -246,7 +250,7 @@ export const dummy_Blogs = [
 		],
 	},
 	{
-		id: 2,
+		id: 4,
 		category: 'Home',
 		title: 'The Top 8 Unique Kitchen gadgets you never knew you needed',
 		image: blogImage2,
@@ -256,7 +260,7 @@ export const dummy_Blogs = [
 		items: [
 			{
 				title: 'The Three-Tiered Oven Rack',
-				image: dummyItem2,
+				image: dummyItem,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$9.99',
 				blurb: blurbLorem,
@@ -264,7 +268,7 @@ export const dummy_Blogs = [
 			},
 			{
 				title: 'The Three-Tiered Oven Rack',
-				image: dummyItem2,
+				image: dummyItem,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$9.99',
 				blurb: blurbLorem,
@@ -272,7 +276,7 @@ export const dummy_Blogs = [
 			},
 			{
 				title: 'The Three-Tiered Oven Rack',
-				image: dummyItem2,
+				image: dummyItem,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$9.99',
 				blurb: blurbLorem,
@@ -280,7 +284,7 @@ export const dummy_Blogs = [
 			},
 			{
 				title: 'The Three-Tiered Oven Rack',
-				image: dummyItem2,
+				image: dummyItem,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$9.99',
 				blurb: blurbLorem,
@@ -322,7 +326,7 @@ export const dummy_Blogs = [
 	},
 
 	{
-		id: 0,
+		id: 5,
 		category: 'Parenting',
 		title: '10 Gift Ideas for New Parents',
 		image: blogImage3,
@@ -331,40 +335,40 @@ export const dummy_Blogs = [
 		subOpening: subOpeningLorem,
 		items: [
 			{
-				title: 'Apron & Garden Glove Set',
-				image: dummyItem,
+				title: 'Boppy ComfyFit Adjust Baby Carrier - Heathered Gray',
+				image: dummyItem4,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$29.99',
 				blurb: blurbLorem,
 				affiliateLink: '/',
 			},
 			{
-				title: 'Apron & Garden Glove Set',
-				image: dummyItem,
+				title: 'Boppy ComfyFit Adjust Baby Carrier - Heathered Gray',
+				image: dummyItem4,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$29.99',
 				blurb: blurbLorem,
 				affiliateLink: '/',
 			},
 			{
-				title: 'Apron & Garden Glove Set',
-				image: dummyItem,
+				title: 'Boppy ComfyFit Adjust Baby Carrier - Heathered Gray',
+				image: dummyItem4,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$29.99',
 				blurb: blurbLorem,
 				affiliateLink: '/',
 			},
 			{
-				title: 'Apron & Garden Glove Set',
-				image: dummyItem,
+				title: 'Boppy ComfyFit Adjust Baby Carrier - Heathered Gray',
+				image: dummyItem4,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$29.99',
 				blurb: blurbLorem,
 				affiliateLink: '/',
 			},
 			{
-				title: 'Apron & Garden Glove Set',
-				image: dummyItem,
+				title: 'Boppy ComfyFit Adjust Baby Carrier - Heathered Gray',
+				image: dummyItem4,
 				imageCredit: 'All product Images via the respective linked source',
 				price: '$29.99',
 				blurb: blurbLorem,

@@ -4,10 +4,10 @@ const BlogCardLayout = ({ data }) => {
 	
 	return (
 		<div className='grid lg:grid-cols-3 gap-x-4 gap-y-20 max-w-5xl mx-auto  bg-dark/10 lg:bg-light '>
-			{data.map((blog, index) => (
+			{data.map((blog, ) => (
 				<BlogCard
-					// key={blog.id}
-					key={index}
+					key={blog.id}
+					id={blog.id}
 					category={blog.category}
 					title={blog.title}
 					image={blog.image}
