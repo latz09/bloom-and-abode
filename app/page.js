@@ -13,7 +13,7 @@ export default function Home() {
 				<Heading title='The Latest' />
 			</div>
 
-			<BlogCardLayout data={dummy_Blogs} />
+			<BlogCardLayout data={dummy_Blogs} priority={true} />
 			<FeaturedBlog data={dummy_Blogs[0]} />
 			<BlogCardLayout data={dummy_Blogs} />
 			<AmazonStore />

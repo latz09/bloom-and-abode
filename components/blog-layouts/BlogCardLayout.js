@@ -1,6 +1,6 @@
 import BlogCard from './BlogCard';
 
-const BlogCardLayout = ({ data }) => {
+const BlogCardLayout = ({ data, priority }) => {
 	
 	return (
 		<div className='grid lg:grid-cols-3 gap-x-4 gap-y-20 max-w-5xl mx-auto  bg-dark/10 lg:bg-light '>
@@ -11,6 +11,7 @@ const BlogCardLayout = ({ data }) => {
 					category={blog.category}
 					title={blog.title}
 					image={blog.image}
+					priority={priority}
 				/>
 			))}
 			

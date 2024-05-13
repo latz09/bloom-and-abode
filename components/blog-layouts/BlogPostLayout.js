@@ -29,7 +29,7 @@ const BlogHeadiing = ({ title, date, image, category }) => {
 			<Heading title={title} />
 			<span className='text-xl lg:text-2xl'>{date}</span>
 			<div className='mt-4'>
-				<Image src={image} alt={title} />
+				<Image src={image} alt={title} priority={true} />
 				<p className='place-self-center mt-2 text-center'>{title}</p>
 			</div>
 		</div>
