@@ -30,7 +30,7 @@ const MobileNav = () => {
 		<div className='flex items-center justify-between'>
 			<div className='flex-1'></div>{' '}
 			{/* Empty div to balance the flex spacing */}
-			<div className='flex-1 flex justify-center scale-125'>
+			<div className='flex-1 flex justify-center scale-150 '>
 				<Logo />
 			</div>
 			<div className='flex-1 flex justify-end mr-8 text-4xl '>

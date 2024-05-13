@@ -8,7 +8,7 @@ import { dummy_Blogs } from '@/data/dummy_blogs/dummy_blogs.js';
 
 export default function Home() {
 	return (
-		<main className='grid lg:gap-16 pb-24 '>
+		<main className='grid lg:gap-16 lg:pb-24 '>
 			<div className='lg:hidden text-center bg-primary py-8'>
 				<Heading title='The Latest' />
 			</div>
@@ -17,7 +17,7 @@ export default function Home() {
 			<FeaturedBlog data={dummy_Blogs[0]} />
 			<BlogCardLayout data={dummy_Blogs} />
 			<AmazonStore />
-			<div className='mt-16'>
+			<div className='mt-16 mb-8'>
 				<Heading title='Archive' />
 			</div>
 			<BlogCardLayout data={dummy_Blogs} />
