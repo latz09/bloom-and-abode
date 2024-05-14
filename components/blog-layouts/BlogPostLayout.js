@@ -32,7 +32,7 @@ const BlogHeadiing = ({ title, date, image, category }) => {
 				<div className='mt-4'></div>
 			</div>
 			<Image src={image} alt={title} priority={true}/>
-			<p className=' mt-2 '>{title}</p>
+			<p className=' mt-2 mx-2 text-center  '>{title}</p>
 		</div>
 	);
 };
