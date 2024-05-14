@@ -24,14 +24,15 @@ export default BlogPostLayout;
 
 const BlogHeadiing = ({ title, date, image, category }) => {
 	return (
-		<div className='grid gap-4 place-items-center mx-4 '>
-			<h4>{category}</h4>
-			<Heading title={title} />
-			<span className='text-xl lg:text-2xl'>{date}</span>
-			<div className='mt-4'>
-				<Image src={image} alt={title} priority={true} />
-				<p className='place-self-center mt-2 text-center'>{title}</p>
+		<div className='grid gap-4 place-items-center '>
+			<div className='grid gap-4 place-items-center mx-2'>
+				<h4>{category}</h4>
+				<Heading title={title} />
+				<span className='text-xl lg:text-2xl'>{date}</span>
+				<div className='mt-4'></div>
 			</div>
+			<Image src={image} alt={title} priority={true} />
+			<p className=' mt-2 '>{title}</p>
 		</div>
 	);
 };
@@ -55,7 +56,7 @@ const BlogItems = ({ items }) => {
 						index={index}
 						image={item.image}
 						price={item.price}
-                        blurb={item.blurb}
+						blurb={item.blurb}
 					/>
 				</div>
 			))}
@@ -67,13 +68,21 @@ const BlogItem = ({ title, index, image, price, blurb }) => {
 	return (
 		<div className='py-4 border-t-2  border-primary grid place-items-center'>
 			<span className='text-7xl text-primary mb-3'>{index + 1}</span>
-			<p className="text-3xl lg:text-5xl mb-8 text-center lg:text-start">{title}</p>
+			<p className='text-3xl lg:text-5xl mb-8 text-center lg:text-start'>
+				{title}
+			</p>
 			<div className='my-4 grid lg:grid-cols-2 gap-16'>
-				<Image src={image} alt={title} className='shadow-md lg:shadow-lg shadow-primary/50' />
+				<Image
+					src={image}
+					alt={title}
+					className='shadow-md lg:shadow-lg shadow-primary/50'
+				/>
 				<div className='grid place-items-center gap-8'>
-					<span className="text-3xl">{price}</span>
-                    <p className="leading-8 lg:text-justify px-3 lg:px-0 text-center mb-4">{blurb}</p>
-                    <ButtonLink title='Buy Now' href={'/'} />
+					<span className='text-3xl'>{price}</span>
+					<p className='leading-8 lg:text-justify px-3 lg:px-0 text-center mb-4'>
+						{blurb}
+					</p>
+					<ButtonLink title='Buy Now' href={'/'} />
 				</div>
 			</div>
 		</div>
