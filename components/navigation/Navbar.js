@@ -46,12 +46,12 @@ const DesktopNav = () => {
 	const rightLinks = navigationLinks.slice(3);
 
 	return (
-		<div className='flex gap-4 items-center justify-between w-full font-bold max-w-7xl mx-auto uppercase tracking-widest'>
+		<div className='flex gap-4 items-center justify-between w-full font-bold max-w-7xl mx-auto uppercase tracking-widest px-2'>
 			<div className='flex gap-6 justify-start flex-1'>
 				{leftLinks.map((link) => (
-					<a key={link.title} href={link.href} className='px-2 '>
+					<Link key={link.title} href={'/'} className='px-2 '>
 						{link.title}
-					</a>
+					</Link>
 				))}
 			</div>
 			<div className='mx-auto'>
@@ -59,7 +59,7 @@ const DesktopNav = () => {
 			</div>
 			<div className='flex gap-6 justify-end flex-1  '>
 				{rightLinks.map((link) => (
-					<Link key={link.title} href={link.href} className='px-2 '>
+					<Link key={link.title} href={'/'} className='px-2 '>
 						{link.title}
 					</Link>
 				))}

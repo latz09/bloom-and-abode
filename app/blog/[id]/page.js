@@ -37,7 +37,7 @@ const BlogPost = ({ params }) => {
 		<div className='grid gap-8 pb-16 lg:mb-12'>
 			<BlogPostLayout data={blog} />
 			<div className="grid gap-8">
-                <Heading title='Related Blogs' />
+                <Heading title='Related Posts' />
 				<BlogCardLayout data={dummy_Blogs.slice(0, 3)} />
 			</div>
 		</div>
