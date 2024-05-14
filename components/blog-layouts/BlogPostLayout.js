@@ -31,7 +31,7 @@ const BlogHeadiing = ({ title, date, image, category }) => {
 				<span className='text-xl lg:text-2xl'>{date}</span>
 				<div className='mt-4'></div>
 			</div>
-			<Image src={image} alt={title} priority={true} />
+			<Image src={image} alt={title} priority={true}/>
 			<p className=' mt-2 '>{title}</p>
 		</div>
 	);
