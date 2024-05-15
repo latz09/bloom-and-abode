@@ -48,7 +48,7 @@ const BlogOpening = ({ mainOpening, subOpening }) => {
 	return (
 		<div className='grid gap-4 text-darkBlog mx-3 lg:mx-0 text-center lg:text-start '>
 			<p className='text-lg leading-8'>{mainOpening}</p>
-			<p className='text-2xl font-bold lg:mr-4 leading-8'>{subOpening}</p>
+			<p className='text-2xl  font-bold lg:mr-4 leading-8'>{subOpening}</p>
 		</div>
 	);
 };
