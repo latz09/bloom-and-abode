@@ -22,4 +22,4 @@ export default async function BlogPost({ params }) {
 	);
 }
 
-// export default BlogPost;
+export const revalidate = 10
