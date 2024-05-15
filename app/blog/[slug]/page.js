@@ -17,7 +17,7 @@ export default async function BlogPost({ params }) {
 
 	return (
 		<>
-			<BlogPostLayout data={post} />
+			<BlogPostLayout data={ post } />
 		</>
 	);
 }
