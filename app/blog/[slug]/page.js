@@ -9,7 +9,7 @@ import BlogPostLayout from '@/components/blog-layouts/BlogPostLayout';
 
 
 export default async function BlogPost({ params }) {
-	const revalidate = 10
+	
 	const { slug } = params; // Params are automatically provided by the App Router
   
 	const query = FETCH_SINGLE_POST_QUERY(slug);
