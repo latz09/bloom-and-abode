@@ -15,8 +15,8 @@ const BlogCard = ({ category, title, image, id, priority, slug }) => {
               src={urlFor(image).url()} // This will fetch the correct URL from Sanity
               alt={title}
               className='rounded-sm shadow shadow-primary/50 mx-auto'
-              height={400}
-              width={400}
+              height={550}
+              width={550}
               priority={priority}
             />
           )}

@@ -36,8 +36,8 @@ const BlogHeadiing = ({ title, date, image, category }) => {
 				src={urlFor(image).url()}
 				alt={title}
 				priority={true}
-				width={400}
-				height={400}
+				width={550}
+				height={550}
 			/>
 			<p className=' mt-2 mx-2 text-center  '>{title}</p>
 		</div>
@@ -82,9 +82,9 @@ const BlogItem = ({ title, index, image, price, blurb }) => {
 				<Image
 					src={urlFor(image).url()}
 					alt={title}
-					width={400}
-					height={400}
-					className='shadow-md lg:shadow-lg shadow-primary/50'
+					width={550}
+					height={550}
+					className='shadow-md lg:shadow-lg shadow-primary/50 place-self-center'
 				/>
 				<div className='grid place-items-center gap-8'>
 					<span className='text-3xl'>{price}</span>

@@ -8,13 +8,10 @@ export const navigationLinks = [
         href: "/category/garden",
     },
     {
-        title: "Outdoor",
-        href: "/category/outdoor",
+        title: "Outdoor Living",
+        href: "/category/outdoor-living",
     },
-    {
-        title: "Living",
-        href: "/category/living",
-    },
+
     {
         title: "Parenting",
         href: "/category/parenting",
@@ -22,5 +19,9 @@ export const navigationLinks = [
     {
         title: "Shop",
         href: "/category/my-shop",
+    },
+    {
+        title: "About",
+        href: "/category/about",
     },
     ];
