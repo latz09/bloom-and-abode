@@ -1,0 +1,17 @@
+// Place this function in your FETCH_SINGLE_POST_QUERY file.
+export const FETCH_SINGLE_POST_QUERY = (slug) => `
+*[_type == 'blogPost' && slug.current == "${slug}"][0] {
+    title,
+    category,
+    image,
+    date,
+    mainOpening,
+    subOpening,
+    items[]{
+        title,
+        image,
+        price,
+        blurb
+    }
+}
+`;

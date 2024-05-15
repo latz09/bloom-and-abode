@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Heading from '../utils/typography';
 import ButtonLink from '../utils/ButtonLink';
+import { urlFor } from '@/lib/imageUrlBulder';
 
 const BlogPostLayout = ({ data }) => {
 	return (
@@ -31,7 +32,13 @@ const BlogHeadiing = ({ title, date, image, category }) => {
 				<span className='text-xl lg:text-2xl'>{date}</span>
 				<div className='mt-4'></div>
 			</div>
-			<Image src={image} alt={title} priority={true}/>
+			<Image
+				src={urlFor(image).url()}
+				alt={title}
+				priority={true}
+				width={400}
+				height={400}
+			/>
 			<p className=' mt-2 mx-2 text-center  '>{title}</p>
 		</div>
 	);
@@ -73,8 +80,10 @@ const BlogItem = ({ title, index, image, price, blurb }) => {
 			</p>
 			<div className='my-4 grid lg:grid-cols-2 gap-16'>
 				<Image
-					src={image}
+					src={urlFor(image).url()}
 					alt={title}
+					width={400}
+					height={400}
 					className='shadow-md lg:shadow-lg shadow-primary/50'
 				/>
 				<div className='grid place-items-center gap-8'>
