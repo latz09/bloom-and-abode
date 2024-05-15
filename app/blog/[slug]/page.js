@@ -7,17 +7,12 @@ import { sanityClient } from '@/lib/sanityConnection';
 import { FETCH_SINGLE_POST_QUERY } from '@/data/queries/FETCH_SINGLE_POST_QUERY';
 import BlogPostLayout from '@/components/blog-layouts/BlogPostLayout';
 
-async function getSinglePost(slug) {
+
+export default async function BlogPost({ params }) {
+	const { slug } = params; // Params are automatically provided by the App Router
+  
 	const query = FETCH_SINGLE_POST_QUERY(slug);
-	const data = await sanityClient.fetch(query);
-
-	return data;
-}
-
-async function BlogPost({ params }) {
-	const { slug } = params;
-
-	const post = await getSinglePost(slug);
+	const post = await sanityClient.fetch(query);
 
 
 	return (
@@ -27,4 +22,4 @@ async function BlogPost({ params }) {
 	);
 }
 
-export default BlogPost;
+// export default BlogPost;
