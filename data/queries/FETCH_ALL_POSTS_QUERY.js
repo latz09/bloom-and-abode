@@ -5,7 +5,5 @@ export const FETCH_ALL_POSTS_QUERY = `
     "currentSlug":slug.current,
     image,
     id
-     
-    
-    
-  }`;
+  }
+`;
