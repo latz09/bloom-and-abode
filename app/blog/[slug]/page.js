@@ -9,10 +9,11 @@ import BlogPostLayout from '@/components/blog-layouts/BlogPostLayout';
 
 
 export default async function BlogPost({ params }) {
+	const revalidate = 10
 	const { slug } = params; // Params are automatically provided by the App Router
   
 	const query = FETCH_SINGLE_POST_QUERY(slug);
-	const post = await sanityClient.fetch(query);
+	const post = await sanityClient.fetch(query, {next: {revalidate}});
 
 
 	return (
@@ -22,4 +23,4 @@ export default async function BlogPost({ params }) {
 	);
 }
 
-export const revalidate = 10
+
