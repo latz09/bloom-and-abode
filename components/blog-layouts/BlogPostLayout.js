@@ -5,7 +5,7 @@ import { urlFor } from '@/lib/imageUrlBulder';
 
 const BlogPostLayout = ({ data }) => {
 	return (
-		<div className='max-w-4xl mx-auto grid gap-12 pb-16'>
+		<div className='max-w-4xl mx-auto grid gap-12 pb-16 mt-8 lg:mt-12'>
 			<BlogHeadiing
 				title={data.title}
 				date={data.date}

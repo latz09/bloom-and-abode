@@ -1,27 +1,27 @@
 export const navigationLinks = [
     {
         title: "Home",
-        href: "/category/home",
+        href: "/home",
     },
     {
         title: "Garden",
-        href: "/category/garden",
+        href: "/garden",
     },
     {
         title: "Outdoor Living",
-        href: "/category/outdoor-living",
+        href: "/outdoor-living",
     },
 
     {
         title: "Parenting",
-        href: "/category/parenting",
+        href: "/parenting",
     },
     {
         title: "Shop",
-        href: "/category/my-shop",
+        href: "/my-shop",
     },
     {
         title: "About",
-        href: "/category/about",
+        href: "/about",
     },
     ];

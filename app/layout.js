@@ -14,10 +14,7 @@ const RootLayout = ({ children }) => {
 					<Navbar />
 				</div>
 				<div className='hidden lg:block h-14 bg-primary'></div>
-				<div className='flex justify-between items-center max-w-5xl mx-auto lg:pt-4 lg:pb-10'>
-					<Slogan />
-					<Socials />
-				</div>
+				
 				<div>{children}</div>
 				<Footer />
 			</body>

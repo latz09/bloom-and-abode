@@ -23,7 +23,7 @@ const FeaturedBlog = async ({ category }) => {
 
 	return (
 		
-			<div className='max-w-5xl mx-auto grid gap-16 mt-24 mb-16'>
+			<div className='max-w-5xl mx-auto grid gap-16 '>
 				<Heading title='Featured Today' />
 				<div className=' lg:flex gap-8 place-items-center'>
 					<div className='lg:w-3/5 grid place-items-center'>
