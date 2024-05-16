@@ -33,7 +33,7 @@ export default async function Home() {
 			<div className='bg-dark text-dark'></div>
 			<div className='grid lg:gap-16 lg:pb-24'>
 				<BlogCardLayout data={data} priority={true} />
-				<FeaturedBlog category='landing' />
+				<FeaturedBlog category='parenting' />
 				<BlogCardLayout data={data} />
 				<AmazonStore />
 				<div className='mt-16 mb-8'>

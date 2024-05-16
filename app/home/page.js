@@ -1,7 +1,20 @@
-import BlogPageLayout from "@/components/blog-layouts/BlogPageLayout";
+import BlogCardLayout from '@/components/blog-layouts/BlogCardLayout';
+import FeaturedBlog from '@/components/blog-layouts/FeaturedBlog';
+import { FETCH_CATEGORY_OF_POSTS_QUERY } from '@/data/queries/FETCH_CATEGORY_OF_POSTS_QUERY';
+import { sanityClient } from '@/lib/sanityConnection';
+import CategoryPageWrapper from '@/components/utils/CategoryPageWrapper';
 
-const categoryHomePage = () => {
-    return ( <BlogPageLayout category='home' />);
-}
- 
-export default categoryHomePage;
+const homePage = async () => {
+	const category = 'home';
+	const query = FETCH_CATEGORY_OF_POSTS_QUERY;
+	const data = await sanityClient.fetch(query, { category });
+	console.log(data);
+	return (
+		<CategoryPageWrapper className='max-w-7xl mx-auto grid gap-12 my-8'>
+			<FeaturedBlog category={category} />
+			{/* <BlogCardLayout data={data} /> */}
+		</CategoryPageWrapper>
+	);
+};
+
+export default homePage;

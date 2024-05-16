@@ -3,3 +3,9 @@ const Heading = ({title}) => {
 }
  
 export default Heading;
+
+
+export const FeaturedHeading = ({title}) => {
+    return ( <h2 className="text-3xl leading-[3rem] lg:text-4xl font-sembold uppercase text-center">{title}</h2> );
+}
+ 

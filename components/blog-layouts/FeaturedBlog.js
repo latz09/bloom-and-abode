@@ -15,37 +15,37 @@ async function getFeaturedPost(category) {
 }
 
 const FeaturedBlog = async ({ category }) => {
+	console.log(category);
 	const featuredPost = await getFeaturedPost(category);
-	const { title, date, mainOpening, imageUrl, slug } =
+	const { title, date, mainOpening, subOpening, imageUrl, slug } =
 		featuredPost[0].featuredPost;
 
-		
-
 	return (
-		
-			<div className='max-w-5xl mx-auto grid gap-16 '>
+		<div className='max-w-7xl mx-auto grid gap-20 pb-16 '>
+			<div>
+				<p className="text-center uppercase mb-4">{category}</p>
 				<Heading title='Featured Today' />
-				<div className=' lg:flex gap-8 place-items-center'>
-					<div className='lg:w-3/5 grid place-items-center'>
-						<Image
-							src={urlFor(imageUrl).url()}
-							alt={title}
-							className='rounded-sm shadow shadow-primary/50'
-							height={450}
-							width={450}
-						/>
-					</div>
-					<div className='grid  gap-4  p-4 lg:w-2/5 '>
-						<h1 className='text-3xl font-bold'>{title}</h1>
-						<p>{date}</p>
-						<p className='leading-8'>{mainOpening}</p>
-						<div className=' mt-2 '>
-							<ButtonLink href={`/blog/${slug.current}`} title='Read More' />
-						</div>
+			</div>
+			<div className=' lg:flex gap-2 place-items-center '>
+				<div className='lg:w-1/2 grid place-items-center'>
+					<Image
+						src={urlFor(imageUrl).url()}
+						alt={title}
+						className='rounded-sm shadow shadow-primary/50'
+						height={450}
+						width={450}
+					/>
+				</div>
+				<div className='grid  gap-4  p-4 lg:w-1/2 '>
+					<h1 className='text-5xl font-bold'>{title}</h1>
+					<p>{date}</p>
+					<p className='leading-8 text-xl'>{subOpening}</p>
+					<div className=' mt-4 '>
+						<ButtonLink href={`/blog/${slug.current}`} title='Read More' />
 					</div>
 				</div>
 			</div>
-		
+		</div>
 	);
 };
 

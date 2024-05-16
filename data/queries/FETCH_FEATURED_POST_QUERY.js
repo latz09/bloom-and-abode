@@ -4,6 +4,8 @@ export const FETCH_FEATURED_POST_QUERY = `
     "featuredPost": selectedPost->{
       title,
       date,
+      subOpening,
+      mainOpening,
       "imageUrl": image.asset->url,
       slug
     }
