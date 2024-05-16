@@ -21,7 +21,7 @@ const FeaturedBlog = async ({ category }) => {
 		featuredPost[0].featuredPost;
 
 	return (
-		<div className='max-w-7xl mx-auto grid gap-20 pb-16 '>
+		<div className='max-w-7xl mx-auto grid gap-12 lg:gap-20 pb-16 '>
 			<div>
 				<p className="text-center uppercase mb-4">{category}</p>
 				<Heading title='Featured Today' />
@@ -34,6 +34,7 @@ const FeaturedBlog = async ({ category }) => {
 						className='rounded-sm shadow shadow-primary/50'
 						height={450}
 						width={450}
+						priority={true}
 					/>
 				</div>
 				<div className='grid  gap-4  p-4 lg:w-1/2 '>
