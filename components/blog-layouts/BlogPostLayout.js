@@ -5,13 +5,14 @@ import { urlFor } from '@/lib/imageUrlBulder';
 import { formatDate } from '@/lib/formatDate';
 
 const BlogPostLayout = ({ data }) => {
+	
 	const formattedDate = formatDate();
 	return (
 		<div className='max-w-4xl mx-auto grid gap-12 pb-16 mt-8 lg:mt-12'>
 			<BlogHeadiing
 				title={data.title}
 				date={formattedDate}
-				image={data.image}
+				image={data.imageUrl}
 				category={data.category}
 			/>
 			<BlogOpening
@@ -35,7 +36,7 @@ const BlogHeadiing = ({ title, date, image, category }) => {
 				<div className='mt-4'></div>
 			</div>
 			<Image
-				src={urlFor(image).url()}
+				src={image}
 				alt={title}
 				priority={true}
 				width={550}

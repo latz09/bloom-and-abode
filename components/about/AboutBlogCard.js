@@ -4,14 +4,16 @@ import { FaLongArrowAltRight } from 'react-icons/fa';
 import { urlFor } from '@/lib/imageUrlBulder';
 
 const AboutBlogCard = ({ category, title, image, id, priority, slug }) => {
+	// console.log(image)
 	return (
 		<Link href={`/blog/${slug}`}>
 			<div
 				className=' '
 				initial={{ opacity: 0 }}
-				animate={{ opacity: 1 }}
+				whileInView={{ opacity: 1 }}
 				transition={{ delay: 0.05, duration: 1 }}
 			>
+				
 				<div className='grid gap-4  bg-light pb-4 lg:pb-0  '>
 					<div className='relative '>
 						<div>

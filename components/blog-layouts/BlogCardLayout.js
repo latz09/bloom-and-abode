@@ -10,7 +10,7 @@ const BlogCardLayout = ({ data, priority }) => {
 					id={blog.id}
 					category={blog.category}
 					title={blog.title}
-					image={blog.image}
+					image={blog.imageUrl}
 					priority={priority}
 					slug={blog.currentSlug}
 				/>

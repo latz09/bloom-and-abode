@@ -14,7 +14,7 @@ const BlogPageLayout  = async ({  category }) => {
 		<div className='py-8 grid gap-16'>
 			<div className="grid gap-4">
 				<p className='uppercase text-center'>{category}</p>
-				<FeaturedBlog category={'Parenting'} />
+				<FeaturedBlog category={{category}} />
 			</div>
 			<BlogCardLayout data={data} />
 		</div>

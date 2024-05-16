@@ -3,7 +3,7 @@ export const FETCH_ALL_POSTS_QUERY = `
     title,
     category,
     "currentSlug":slug.current,
-    image,
+    "imageUrl": image.asset->url,
     id
   }
 `;
