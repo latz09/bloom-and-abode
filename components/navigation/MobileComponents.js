@@ -46,7 +46,7 @@ export const MenuModal = ({ closeMenu }) => {
 				initial={{ x: '100%' }}
 				animate={{ x: 0 }}
 				transition={{ duration: 0.5 }}
-				className='flex-1 flex justify-center items-center bg-primary '
+				className='py-6 flex justify-center items-center bg-primary '
 			>
 				<BottomHalf />
 			</motion.div>
@@ -67,11 +67,11 @@ const CloseModalButton = ({ closeMenu }) => {
 
 const TopHalf = ({ closeMenu }) => {
 	return (
-		<div className='grid '>
+		<div className='grid gap-7 pb-4 '>
 			<div className='   text-center tracking-wider opacity-80 uppercase '>
 				Shop By Category
 			</div>
-			<div className='grid grid-cols-2 gap-x-4 gap-y-8 p-8 place-items-center'>
+			<div className='grid grid-cols-2 gap-x-4 gap-y-8 px-8 place-items-center  py-4'>
 				{navigationLinks.slice(0, 6).map((link, index) => (
 					<div key={index} className='col-span-1'>
 						<Link href={link.href} passHref>
@@ -82,7 +82,7 @@ const TopHalf = ({ closeMenu }) => {
 					</div>
 				))}
 			</div>
-			<div className='place-self-center mt-8'>
+			<div className='place-self-center  '>
 				<EmailSubscribe />
 			</div>
 		</div>
@@ -91,9 +91,9 @@ const TopHalf = ({ closeMenu }) => {
 
 const BottomHalf = () => {
 	return (
-		<div className='flex flex-col place-items-center gap-8'>
+		<div className='flex flex-col place-items-center gap-5'>
 			<Logo logoType='house' />
-			<div className='grid gap-12 place-items-center'>
+			<div className='grid gap-12 place-items-center mb-2'>
 				<Socials placement='footer' />
 			</div>
 			<Logo />
