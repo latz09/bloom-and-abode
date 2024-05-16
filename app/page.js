@@ -36,10 +36,10 @@ export default async function Home() {
 				<FeaturedBlog category='parenting' />
 				<BlogCardLayout data={data} />
 				<AmazonStore />
-				<div className='mt-16 mb-8'>
+				{/* <div className='mt-16 mb-8'>
 					<Heading title='Archive' />
-				</div>
-				<BlogCardLayout data={data} />
+				</div> */}
+				{/* <BlogCardLayout data={data} /> */}
 			</div>
 		</main>
 	);

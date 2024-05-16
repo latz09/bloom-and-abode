@@ -46,7 +46,7 @@ const DesktopNav = () => {
 	const rightLinks = navigationLinks.slice(3);
 
 	return (
-		<div className='flex gap-4 items-center justify-between w-full font-bold max-w-7xl mx-auto uppercase tracking-widest px-2'>
+		<div className='flex gap-4 items-center justify-between w-full font-bold max-w-7xl mx-auto uppercase tracking-widest px-2 text-center'>
 			<div className='flex gap-6 justify-start flex-1'>
 				{leftLinks.map((link) => (
 					<Link key={link.title} href={link.href} className='px-2 '>
