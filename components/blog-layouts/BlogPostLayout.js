@@ -2,13 +2,15 @@ import Image from 'next/image';
 import Heading from '../utils/typography';
 import ButtonLink from '../utils/ButtonLink';
 import { urlFor } from '@/lib/imageUrlBulder';
+import { formatDate } from '@/lib/formatDate';
 
 const BlogPostLayout = ({ data }) => {
+	const formattedDate = formatDate();
 	return (
 		<div className='max-w-4xl mx-auto grid gap-12 pb-16 mt-8 lg:mt-12'>
 			<BlogHeadiing
 				title={data.title}
-				date={data.date}
+				date={formattedDate}
 				image={data.image}
 				category={data.category}
 			/>
@@ -78,7 +80,7 @@ const BlogItem = ({ title, index, image, price, blurb }) => {
 			<p className='text-3xl lg:text-5xl mb-8 text-center lg:text-start'>
 				{title}
 			</p>
-			<div className='my-4 grid lg:grid-cols-2 gap-16'>
+			<div className='my-4 grid lg:grid-cols-2 gap-8 lg:gap-16'>
 				<Image
 					src={urlFor(image).url()}
 					alt={title}

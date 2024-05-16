@@ -7,6 +7,8 @@ import { FETCH_FEATURED_POST_QUERY } from '@/data/queries/FETCH_FEATURED_POST_QU
 import { sanityClient } from '@/lib/sanityConnection';
 import Link from 'next/link';
 
+import { formatDate } from '@/lib/formatDate';
+
 async function getFeaturedPost(category) {
 	const query = FETCH_FEATURED_POST_QUERY;
 	const data = await sanityClient.fetch(query, { category });
@@ -20,6 +22,8 @@ const FeaturedBlog = async ({ category }) => {
 	const { title, date, mainOpening, subOpening, imageUrl, slug } =
 		featuredPost[0].featuredPost;
 
+	const formatedDate = formatDate()
+
 	return (
 		<div className='max-w-7xl mx-auto grid gap-12 lg:gap-20 pb-16 '>
 			<div>
@@ -31,7 +35,7 @@ const FeaturedBlog = async ({ category }) => {
 				<Heading title='Featured Today' />
 			</div>
 			<div className=' lg:flex gap-2 place-items-center '>
-				<div className='lg:w-1/2 grid place-items-center'>
+				<div className='lg:w-1/2  grid place-items-center'>
 					<Image
 						src={urlFor(imageUrl).url()}
 						alt={title}
@@ -43,7 +47,7 @@ const FeaturedBlog = async ({ category }) => {
 				</div>
 				<div className='grid  gap-4  p-4 lg:w-1/2 '>
 					<h1 className='text-5xl font-bold'>{title}</h1>
-					<p>{date}</p>
+					<p>{formatedDate}</p>
 					<p className='leading-8 text-xl'>{subOpening}</p>
 					<div className=' mt-4 '>
 						<ButtonLink href={`/blog/${slug.current}`} title='Read More' />
