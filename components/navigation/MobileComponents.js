@@ -67,7 +67,7 @@ const CloseModalButton = ({ closeMenu }) => {
 
 const TopHalf = ({ closeMenu }) => {
 	return (
-		<div className='grid gap-7 pb-4 '>
+		<div className='grid gap-7 pb-2 '>
 			<div className='   text-center tracking-wider opacity-80 uppercase '>
 				Shop By Category
 			</div>
