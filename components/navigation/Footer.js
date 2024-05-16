@@ -3,10 +3,14 @@ import brandingLogo from '@/public/images/logos/side-by-side-transparent-large.p
 import Image from 'next/image';
 import Link from 'next/link';
 import Socials from '../utils/Socials';
+import EmailSubscribe from './MobileComponents';
 
 const Footer = () => {
 	return (
-		<div className='pt-12 bg-primary '>
+		<div className='pt-12 bg-primary grid '>
+			<div className='mx-auto mb-16'>
+				<EmailSubscribe color='dark'/>
+			</div>
 			<div className='max-w-5xl mx-auto grid gap-8 place-items-center'>
 				<Branding />
 				<NavLinks />

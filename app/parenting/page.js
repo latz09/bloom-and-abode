@@ -5,13 +5,13 @@ import { sanityClient } from '@/lib/sanityConnection';
 import CategoryPageWrapper from '@/components/utils/CategoryPageWrapper';
 
 const parentingPage = async () => {
-	const category = 'parenting';
+	const category = 'Parenting';
 	const query = FETCH_CATEGORY_OF_POSTS_QUERY;
 	const data = await sanityClient.fetch(query, { category });
 	
 	return (
 		<CategoryPageWrapper className='max-w-7xl mx-auto grid gap-12 my-8'>
-			<FeaturedBlog category={category} />
+			<FeaturedBlog category={category.toLocaleLowerCase()} />
 			<BlogCardLayout data={data} />
 		</CategoryPageWrapper>
 	);

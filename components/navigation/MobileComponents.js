@@ -67,7 +67,7 @@ const CloseModalButton = ({ closeMenu }) => {
 
 const TopHalf = ({ closeMenu }) => {
 	return (
-		<div className='grid gap-7 pb-2 '>
+		<div className='grid gap-7 pb-8 '>
 			<div className='   text-center tracking-wider opacity-80 uppercase '>
 				Shop By Category
 			</div>
@@ -91,17 +91,18 @@ const TopHalf = ({ closeMenu }) => {
 
 const BottomHalf = () => {
 	return (
-		<div className='flex flex-col place-items-center gap-5'>
-			<Logo logoType='house' />
-			<div className='grid gap-12 place-items-center mb-2'>
-				<Socials placement='footer' />
+		<div className='flex flex-col place-items-center pt-8'>
+			<Socials placement='footer' />
+
+			<div className="grid place-items-center mt-12">
+				<Logo logoType='house' />
+				<Logo />
 			</div>
-			<Logo />
 		</div>
 	);
 };
 
-const EmailSubscribe = () => {
+const EmailSubscribe = ({ color }) => {
 	const [email, setEmail] = useState('');
 
 	const handleSubmit = (event) => {
@@ -118,13 +119,16 @@ const EmailSubscribe = () => {
 			<input
 				type='email'
 				placeholder='Enter your email'
-				className='p-2 border text-dark border-primary/40 bg-dark/5 focus:outline-none focus:border-dark/50 focus:bg-primary '
+				className={`${color === 'dark' ? 'text-dark border-dark/40 bg-light focus:outline-none focus:border-dark/50 focus:bg-primary' : ' bg-primary text-dark  hover:bg-light'} px-4 py-2 border' font-bold`}
 				value={email}
 				onChange={(e) => setEmail(e.target.value)}
 				required
 			/>
 
-			<button type='submit' className='p-2 shadow-lg bg-primary text-dark font-bold hover:bg-light'>
+			<button
+				type='submit'
+				className={`${color === 'dark' ? 'bg-dark text-light' : ' bg-primary text-dark font-bold hover:bg-light'} px-4 py-2 shadow-lg`}
+			>
 				Subscribe Now
 			</button>
 		</form>

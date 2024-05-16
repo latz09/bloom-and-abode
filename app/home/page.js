@@ -6,15 +6,15 @@ import CategoryPageWrapper from '@/components/utils/CategoryPageWrapper';
 
 const homePage = async () => {
 	const category = 'Home';
-	const query = FETCH_CATEGORY_OF_POSTS_QUERY;
+	const query = FETCH_CATEGORY_OF_POSTS_QUERY
 	const data = await sanityClient.fetch(query, { category });
 	
 
 	return (
 		<CategoryPageWrapper className='max-w-7xl mx-auto grid gap-12 my-8'>
 			<div>
-				<FeaturedBlog category={'home'} />
-				{/* <BlogCardLayout data={data} /> */}
+				<FeaturedBlog category={category.toLocaleLowerCase()} />
+				<BlogCardLayout data={data} />
 			</div>
 		</CategoryPageWrapper>
 	);

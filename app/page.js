@@ -12,17 +12,13 @@ import { FETCH_ALL_POSTS_QUERY } from '@/data/queries/FETCH_ALL_POSTS_QUERY';
 
 import { sanityClient } from '@/lib/sanityConnection';
 
-async function getAllPosts() {
-	const query = FETCH_ALL_POSTS_QUERY;
-	const data = await sanityClient.fetch(query);
 
-	return data;
-}
 
-export const revalidate = 10;
+
 
 export default async function Home() {
-	const data = await getAllPosts();
+	const query = FETCH_ALL_POSTS_QUERY;
+	const data = await sanityClient.fetch(query);
 
 	return (
 		<main>
@@ -46,3 +42,4 @@ export default async function Home() {
 		</main>
 	);
 }
+export const revalidate = 10;

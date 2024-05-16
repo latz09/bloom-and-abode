@@ -7,7 +7,8 @@ export const FETCH_FEATURED_POST_QUERY = `
       subOpening,
       mainOpening,
       "imageUrl": image.asset->url,
-      slug
+      slug,
+      _id
     }
   }
 `;
