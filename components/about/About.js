@@ -1,8 +1,11 @@
+import Socials from '../utils/Socials';
 import { AboutHeading, FeaturedHeading } from '../utils/typography';
 
 const About = () => {
 	return (
-		<div className='grid gap-2 lg:gap-4 mx-2 '>
+		<div className='grid gap-2 lg:gap-4 mx-2 place-items-center '>
+			<div className="mb-4">
+			<Socials placement='footer' /></div>
 			<AboutHeading title="Hi, I'm Emily" />
 			<FeaturedHeading title='Welcome to Bloom & Abode,' />
 			<p className='text-lg lg:text-xl text-center leading-8 lg:leading-10 max-w-3xl mx-auto px-3'>

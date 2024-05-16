@@ -1,12 +1,21 @@
 import About from '@/components/about/About';
 import RecentFaveBlogs from '@/components/blog-layouts/RecentFaveBlogs';
+import ButtonLink from '@/components/utils/ButtonLink';
+import CategoryPageWrapper from '@/components/utils/CategoryPageWrapper';
+import Socials from '@/components/utils/Socials';
 
 const AboutPage = async () => {
 	return (
-		<div className='pt-12 pb-24  grid gap-8 lg:gap-16'>
-			<About />
-			<RecentFaveBlogs />
-		</div>
+		<CategoryPageWrapper>
+			<div className='pt-8   grid gap-16 lg:gap-24'>
+				<div className='grid place-items-center gap-10'>
+					<About />
+
+					<ButtonLink href='/' title='View My Store' />
+				</div>
+				<RecentFaveBlogs />
+			</div>
+		</CategoryPageWrapper>
 	);
 };
 
