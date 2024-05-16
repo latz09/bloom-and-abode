@@ -31,7 +31,7 @@ export default async function Home() {
 				<Heading title='The Latest' />
 			</div>
 			<div className='bg-dark text-dark'></div>
-			<div className='grid lg:gap-16 lg:pb-24'>
+			<div className='grid gap-16 lg:gap-32 lg:pb-24'>
 				<BlogCardLayout data={data} priority={true} />
 				<FeaturedBlog category='parenting' />
 				<BlogCardLayout data={data} />
