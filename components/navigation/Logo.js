@@ -1,15 +1,27 @@
-import logo from '@/public/images/logos/just-text.png';
+import logo1 from '@/public/images/logos/just-text.png';
+import logo2 from '@/public/images/logos/house-transparent.png';
 import Image from 'next/image';
 import Link from 'next/link';
 
-const Logo = () => {
-	return (
-		<div>
-			<Link href='/'>
-				<Image src={logo} alt='Side by Side logo' />
-			</Link>
-		</div>
-	);
+const Logo = ({logoType}) => {
+	if (logoType === 'house') {
+		return (
+			<div>
+				<Link href='/' className="">
+					<Image src={logo2} alt='Side by Side logo' height={120} />
+				</Link>
+			</div>
+		);
+	} else {
+		return (
+			<div>
+				<Link href='/'>
+					<Image src={logo1} alt='Side by Side logo' />
+				</Link>
+			</div>
+		);
+	}
+
 };
 
 export default Logo;

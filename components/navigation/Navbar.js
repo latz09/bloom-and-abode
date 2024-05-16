@@ -1,12 +1,14 @@
+'use client';
+
 import Link from 'next/link';
 import Logo from './Logo';
 import { navigationLinks } from '@/data/navigation/navigation-links';
-import { CiMenuBurger } from 'react-icons/ci';
-import Slogan from '../utils/Slogan';
+import { useState, useEffect } from 'react';
 
+import { MenuModal, NavbarHead } from './MobileComponents';
 const Navbar = () => {
 	return (
-		<div className='  '>
+		<>
 			<div className=' bg-light'>
 				<div className='block lg:hidden'>
 					<MobileNav />
@@ -15,27 +17,37 @@ const Navbar = () => {
 					<DesktopNav />
 				</div>
 			</div>
-			{/* <div>
-				<div className='hidden lg:block h-24 bg-primary '></div>
-				<Slogan />
-			</div> */}
-		</div>
+		</>
 	);
 };
 
 export default Navbar;
 
 const MobileNav = () => {
+	const [isMenuOpen, setIsMenuOpen] = useState(false);
+
+	const toggleMenu = () => {
+		setIsMenuOpen(!isMenuOpen);
+	};
+
+	// Close the menu when a link is clicked
+	const closeMenu = () => {
+		setIsMenuOpen(false);
+	};
+
+	// Handle the body scroll lock
+	useEffect(() => {
+		if (isMenuOpen) {
+			document.body.style.overflow = 'hidden';
+		} else {
+			document.body.style.overflow = '';
+		}
+	}, [isMenuOpen]);
+
 	return (
-		<div className='flex items-center justify-between'>
-			<div className='flex-1'></div>{' '}
-			{/* Empty div to balance the flex spacing */}
-			<div className='flex-1 flex justify-center scale-150 '>
-				<Logo />
-			</div>
-			<div className='flex-1 flex justify-end mr-8 text-4xl '>
-				<CiMenuBurger />
-			</div>
+		<div className='relative'>
+			<NavbarHead toggleMenu={toggleMenu} />
+			{isMenuOpen && <MenuModal closeMenu={closeMenu} />}
 		</div>
 	);
 };
