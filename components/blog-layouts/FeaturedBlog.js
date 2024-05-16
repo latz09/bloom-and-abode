@@ -23,7 +23,11 @@ const FeaturedBlog = async ({ category }) => {
 	return (
 		<div className='max-w-7xl mx-auto grid gap-12 lg:gap-20 pb-16 '>
 			<div>
-				<p className="text-center uppercase mb-4">{category}</p>
+				<p
+					className={`${category === 'landing' ? 'hidden' : 'text-center uppercase mb-4'}`}
+				>
+					{category}
+				</p>
 				<Heading title='Featured Today' />
 			</div>
 			<div className=' lg:flex gap-2 place-items-center '>
