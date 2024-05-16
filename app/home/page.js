@@ -21,3 +21,4 @@ const homePage = async () => {
 };
 
 export default homePage;
+export const revalidate = 10;

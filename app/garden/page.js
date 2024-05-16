@@ -18,3 +18,4 @@ const gardenPage = async () => {
 };
 
 export default gardenPage;
+export const revalidate = 10;

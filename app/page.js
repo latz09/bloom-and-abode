@@ -7,6 +7,7 @@ import Heading from '@/components/utils/typography';
 // import { data } from '@/data/data/data.js';
 import { FETCH_ALL_POSTS_QUERY } from '@/data/queries/FETCH_ALL_POSTS_QUERY';
 
+
 import { sanityClient } from '@/lib/sanityConnection';
 
 async function getAllPosts() {
@@ -22,7 +23,9 @@ export default async function Home() {
 	const data = await getAllPosts();
 
 	return (
-		<main className=' '>
+		<main 
+			
+		>
 			<div className='flex justify-between items-center max-w-5xl mx-auto lg:pt-4 lg:pb-10 w-full'>
 				<Slogan />
 				<Socials />
@@ -31,7 +34,8 @@ export default async function Home() {
 				<Heading title='The Latest' />
 			</div>
 			<div className='bg-dark text-dark'></div>
-			<div className='grid gap-16 lg:gap-32 lg:pb-24'>
+			<div className='grid gap-16 lg:gap-32 lg:pb-24' >
+
 				<BlogCardLayout data={data} priority={true} />
 				<FeaturedBlog category='landing' />
 				<BlogCardLayout data={data} />

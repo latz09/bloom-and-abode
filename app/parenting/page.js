@@ -18,3 +18,4 @@ const parentingPage = async () => {
 };
 
 export default parentingPage;
+export const revalidate = 10;

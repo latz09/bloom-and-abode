@@ -19,3 +19,4 @@ const outdoorLivingPage = async () => {
 };
 
 export default outdoorLivingPage;
+export const revalidate = 10;
