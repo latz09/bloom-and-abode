@@ -12,7 +12,7 @@ const AboutPage = async () => {
 				<div className='grid place-items-center gap-10'>
 					<About />
 
-					<ButtonLink href='/' title='View My Store' />
+					
 				</div>
 				<RecentFaveBlogs />
 				

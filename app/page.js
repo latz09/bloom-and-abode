@@ -35,7 +35,7 @@ export default async function Home() {
 				<div className='mt-12'>
 					<FeaturedBlog category='landing' />
 				</div>
-			
+			<About />
 				<RecentFaveBlogs needLink={true} />
 				<AmazonStore />
 			</div>

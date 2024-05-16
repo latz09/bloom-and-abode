@@ -3,6 +3,7 @@ import { FETCH_RECENT_FAVE_POSTS_QUERY } from '@/data/queries/FETCH_RECENT_FAVE_
 import { FeaturedHeading } from '../utils/typography';
 import BlogCardLayout from './BlogCardLayout';
 import ButtonLink from '../utils/ButtonLink';
+import About from '../about/About';
 
 const RecentFaveBlogs = async ({  }) => {
 	const query = FETCH_RECENT_FAVE_POSTS_QUERY;
@@ -10,8 +11,8 @@ const RecentFaveBlogs = async ({  }) => {
 
 	return (
 		<div className='grid gap-8 lg:gap-16'>
-			<FeaturedHeading title='My Recent Faves' />
 
+			<FeaturedHeading title='My Recent Faves' />
 			<BlogCardLayout data={allPosts[0].selectedPosts} />
 		</div>
 	);
