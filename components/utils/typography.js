@@ -22,3 +22,10 @@ export const FeaturedHeading = ({ title }) => {
 		</h2>
 	);
 };
+export const AboutHeading = ({ title }) => {
+	return (
+		<h2 className='text-3xl leading-[3rem] lg:text-4xl font-semibold uppercase text-center'>
+			{title}
+		</h2>
+	);
+};
