@@ -5,7 +5,7 @@ import { urlFor } from '@/lib/imageUrlBulder';
 import { formatDate } from '@/lib/formatDate';
 
 const BlogPostLayout = ({ data }) => {
-	
+	console.log(data)
 	const formattedDate = formatDate();
 	return (
 		<div className='max-w-4xl mx-auto grid gap-12 pb-16 mt-8 lg:mt-12'>
@@ -13,31 +13,32 @@ const BlogPostLayout = ({ data }) => {
 				title={data.title}
 				date={formattedDate}
 				image={data.imageUrl}
+				alt={data.slug.current}
 				category={data.category}
 			/>
 			<BlogOpening
 				mainOpening={data.mainOpening}
 				subOpening={data.subOpening}
 			/>
-			<BlogItems items={data.items} />
+			<BlogItems items={data.items} alt={data.slug.current} />
 		</div>
 	);
 };
 
 export default BlogPostLayout;
 
-const BlogHeadiing = ({ title, date, image, category }) => {
+const BlogHeadiing = ({ title, date, image, category, alt }) => {
 	return (
 		<div className='grid gap-4 place-items-center '>
 			<div className='grid gap-4 place-items-center mx-2'>
 				<h4>{category}</h4>
 				<Heading title={title} />
-				<span className='text-xl lg:text-2xl'>{date}</span>
-				<div className='mt-4'></div>
+				<span className='text-xl lg:text-2xl mb-4'>{date}</span>
+			
 			</div>
 			<Image
 				src={image}
-				alt={title}
+				alt={alt}
 				priority={true}
 				width={550}
 				height={550}
@@ -56,7 +57,7 @@ const BlogOpening = ({ mainOpening, subOpening }) => {
 	);
 };
 
-const BlogItems = ({ items }) => {
+const BlogItems = ({ items, alt }) => {
 	return (
 		<div className='grid gap-16'>
 			{items.map((item, index) => (
@@ -65,6 +66,7 @@ const BlogItems = ({ items }) => {
 						title={item.title}
 						index={index}
 						image={item.image}
+						alt={alt}
 						price={item.price}
 						blurb={item.blurb}
 					/>
@@ -74,7 +76,7 @@ const BlogItems = ({ items }) => {
 	);
 };
 
-const BlogItem = ({ title, index, image, price, blurb }) => {
+const BlogItem = ({ title, index, image, price, blurb, alt }) => {
 	return (
 		<div className='py-4 border-t-2  border-primary grid place-items-center'>
 			<span className='text-7xl text-primary mb-3'>{index + 1}</span>
@@ -84,7 +86,7 @@ const BlogItem = ({ title, index, image, price, blurb }) => {
 			<div className='my-4 grid lg:grid-cols-2 gap-8 lg:gap-16'>
 				<Image
 					src={urlFor(image).url()}
-					alt={title}
+					alt={alt}
 					width={550}
 					height={550}
 					className='shadow-md lg:shadow-lg shadow-primary/50 place-self-center'

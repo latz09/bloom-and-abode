@@ -7,6 +7,8 @@ export const FETCH_SINGLE_POST_QUERY = (slug) => `
     date,
     mainOpening,
     subOpening,
+    slug,
+    seoSummary,
     items[]{
         title,
         image,

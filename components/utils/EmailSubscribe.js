@@ -1,26 +1,30 @@
 'use client';
 import { useState } from 'react';
+import { sanityClient } from '@/lib/sanityConnection';
 
 const EmailSubscribe = ({ color }) => {
+	const client = sanityClient;
 	const [email, setEmail] = useState('');
 
 	const handleSubmit = async (event) => {
 		event.preventDefault();
+
 		try {
-		  const response = await fetch('/api/subscribe', {
-			method: 'POST',
-			headers: {
-			  'Content-Type': 'application/json',
-			},
-			body: JSON.stringify({ email }),
-		  });
-		  const data = await response.json();
-		  console.log('Server response:', data);
-		  setEmail(''); // Reset the input after a successful submit
+			// Posting data to Sanity
+			const result = await client.create({
+				_type: 'document',
+				address: email,
+				subscribedOn: new Date().toISOString(),
+			});
+
+			console.log('Email saved', result);
+			alert('Thank you for subscribing!');
+			setEmail(''); // Clear the form
 		} catch (error) {
-		  console.error('Subscription error:', error);
+			console.error('Failed to save email', error);
+			alert('Failed to subscribe, please try again.');
 		}
-	  };
+	};
 
 	return (
 		<form
@@ -30,8 +34,7 @@ const EmailSubscribe = ({ color }) => {
 			<input
 				type='email'
 				placeholder='Enter email'
-				className="border border-dark/40 bg-primary text-dark focus:border-dark/0 focus:outline-none focus:border-none px-2 py-2 font-bold text-center"
-
+				className='border border-dark/40 bg-primary text-dark focus:border-dark/0 focus:outline-none focus:border-none px-2 py-2 font-bold text-center'
 				value={email}
 				onChange={(e) => setEmail(e.target.value)}
 				required
@@ -48,3 +51,4 @@ const EmailSubscribe = ({ color }) => {
 };
 
 export default EmailSubscribe;
+
