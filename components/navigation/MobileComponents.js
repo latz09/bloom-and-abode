@@ -34,9 +34,8 @@ export const MenuModal = ({ closeMenu }) => {
 			transition={{ duration: 0.8 }}
 			className='fixed inset-0 bg-light flex flex-col justify-evenly z-50'
 		>
-			
-				<CloseModalButton closeMenu={closeMenu} />
-			
+			<CloseModalButton closeMenu={closeMenu} />
+
 			<motion.div
 				initial={{ x: '-100%' }}
 				animate={{ x: 0 }}
@@ -71,7 +70,7 @@ const CloseModalButton = ({ closeMenu }) => {
 const TopHalf = ({ closeMenu }) => {
 	return (
 		<div className='grid gap-16'>
-			<NavLinks />
+			<NavLinks closeMenu={closeMenu} />
 			<div className='place-self-center'>
 				<Socials placement='footer' />
 			</div>
@@ -91,9 +90,12 @@ const BottomHalf = () => {
 	);
 };
 
-const NavLinks = () => {
+const NavLinks = ({ closeMenu}) => {
 	return (
-		<div className='grid grid-cols-2 gap-y-7  place-items-center  w-full '>
+		<div
+			className='grid grid-cols-2 gap-y-7  place-items-center  w-full '
+			onClick={closeMenu}
+		>
 			{navigationLinks.map((link) => (
 				<Link key={link.title} href={link.href}>
 					<span className='text-lg font-bold hover:text-dark/70 transition duration-700 tracking-wider'>
