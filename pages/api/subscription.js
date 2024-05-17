@@ -1,6 +1,7 @@
 import { sanityClient } from '@/lib/sanityConnection';
 
-const client = sanityClient;
+const client = sanityClient();
+
 
 export default async function handler(req, res) {
     if (req.method === 'POST') {
