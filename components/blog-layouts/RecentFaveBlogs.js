@@ -19,4 +19,4 @@ const RecentFaveBlogs = async ({  }) => {
 };
 
 export default RecentFaveBlogs;
-export const revalidate = 10;
+// export const revalidate = 10;
