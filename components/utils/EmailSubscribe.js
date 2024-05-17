@@ -4,14 +4,23 @@ import { useState } from 'react';
 const EmailSubscribe = ({ color }) => {
 	const [email, setEmail] = useState('');
 
-	const handleSubmit = (event) => {
+	const handleSubmit = async (event) => {
 		event.preventDefault();
-		// Here you would typically handle the email submission,
-		// such as sending it to a server or an API endpoint.
-		console.log('Subscribed with:', email);
-		// Reset the input after submit
-		setEmail('');
-	};
+		try {
+		  const response = await fetch('/api/subscribe', {
+			method: 'POST',
+			headers: {
+			  'Content-Type': 'application/json',
+			},
+			body: JSON.stringify({ email }),
+		  });
+		  const data = await response.json();
+		  console.log('Server response:', data);
+		  setEmail(''); // Reset the input after a successful submit
+		} catch (error) {
+		  console.error('Subscription error:', error);
+		}
+	  };
 
 	return (
 		<form
