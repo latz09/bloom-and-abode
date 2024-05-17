@@ -8,6 +8,9 @@ import { FETCH_SINGLE_POST_QUERY } from '@/data/queries/FETCH_SINGLE_POST_QUERY'
 import BlogPostLayout from '@/components/blog-layouts/BlogPostLayout';
 import BlogPostWrapper from '@/components/utils/BlogPostWrapper';
 
+
+
+
 export default async function BlogPost({ params }) {
 	const { slug } = params; // Params are automatically provided by the App Router
 
@@ -24,3 +27,5 @@ export default async function BlogPost({ params }) {
 }
 
 export const revalidate = 10;
+
+

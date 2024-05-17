@@ -21,3 +21,5 @@ const BlogCardLayout = ({ data, priority }) => {
 };
 
 export default BlogCardLayout;
+
+export const revalidate = 10;

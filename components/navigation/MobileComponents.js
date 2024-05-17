@@ -31,7 +31,7 @@ export const MenuModal = ({ closeMenu }) => {
 			initial={{ opacity: 0 }}
 			animate={{ opacity: 1 }}
 			transition={{ duration: 0.8 }}
-			className='fixed inset-0 bg-light flex flex-col justify-evenly'
+			className='fixed inset-0 bg-light flex flex-col justify-evenly z-50'
 		>
 			<CloseModalButton closeMenu={closeMenu} />
 			<motion.div
@@ -67,13 +67,11 @@ const CloseModalButton = ({ closeMenu }) => {
 
 const TopHalf = ({ closeMenu }) => {
 	return (
-		<div className='grid gap-7 pb-8 '>
-			<div className='   text-center tracking-wider opacity-80 uppercase '>
-				Shop By Category
-			</div>
-			<div className='grid grid-cols-2 gap-x-4 gap-y-8 px-8 place-items-center  py-4'>
+		<div className='grid gap-4 py-8 '>
+		
+			<div className='grid grid-cols-2 gap-x-4 gap-y-8 px-8 place-items-center my-12 '>
 				{navigationLinks.slice(0, 6).map((link, index) => (
-					<div key={index} className='col-span-1'>
+					<div key={index} className='col-span-1 '>
 						<Link href={link.href} passHref>
 							<span className='text-lg tracking-widest' onClick={closeMenu}>
 								{link.title}
@@ -115,11 +113,11 @@ const EmailSubscribe = ({ color }) => {
 	};
 
 	return (
-		<form onSubmit={handleSubmit} className='flex items-center space-x-6'>
+		<form onSubmit={handleSubmit} className='grid gap-4 place-items-center lg:flex lg:items-center lg:space-x-6'>
 			<input
 				type='email'
 				placeholder='Enter email'
-				className={`${color === 'dark' ? 'text-dark border-dark/40 bg-light focus:outline-none focus:border-dark/50 focus:bg-primary' : ' bg-primary text-dark  hover:bg-light'} px-2 py-2 border' font-bold`}
+				className={`${color === 'dark' ? 'text-dark border-dark/40 bg-dark focus:outline-none focus:border-dark/50  focus:bg-primary' : ' bg-primary text-dark  focus:bg-light focus:border-none'} px-2 py-2 border' font-bold text-center`}
 				value={email}
 				onChange={(e) => setEmail(e.target.value)}
 				required
@@ -127,7 +125,7 @@ const EmailSubscribe = ({ color }) => {
 
 			<button
 				type='submit'
-				className={`${color === 'dark' ? 'bg-dark text-light' : ' bg-primary text-dark font-bold hover:bg-light'} px-4 py-2 shadow-lg`}
+				className={`${color === 'dark' ? 'bg-dark text-light' : ' bg-primary text-dark font-bold hover:bg-light'} px-4 py-2 shadow-lg w-full`}
 			>
 				Subscribe Now
 			</button>

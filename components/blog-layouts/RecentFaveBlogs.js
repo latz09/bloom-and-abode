@@ -2,12 +2,12 @@ import { sanityClient } from '@/lib/sanityConnection';
 import { FETCH_RECENT_FAVE_POSTS_QUERY } from '@/data/queries/FETCH_RECENT_FAVE_POSTS_QUERY';
 import { FeaturedHeading } from '../utils/typography';
 import BlogCardLayout from './BlogCardLayout';
-import ButtonLink from '../utils/ButtonLink';
-import About from '../about/About';
+
 
 const RecentFaveBlogs = async ({  }) => {
 	const query = FETCH_RECENT_FAVE_POSTS_QUERY;
 	const allPosts = await sanityClient.fetch(query);
+	console.log(allPosts[0].selectedPosts)
 
 	return (
 		<div className='grid gap-8 lg:gap-16'>
