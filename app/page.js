@@ -12,10 +12,6 @@ import { FETCH_ALL_POSTS_QUERY } from '@/data/queries/FETCH_ALL_POSTS_QUERY';
 
 import { sanityClient } from '@/lib/sanityConnection';
 
-
-
-
-
 export default async function Home() {
 	const query = FETCH_ALL_POSTS_QUERY;
 	const data = await sanityClient.fetch(query);
@@ -35,7 +31,7 @@ export default async function Home() {
 				<div className='mt-12'>
 					<FeaturedBlog category='landing' />
 				</div>
-			<About />
+				<About />
 				<RecentFaveBlogs needLink={true} />
 				<AmazonStore />
 			</div>

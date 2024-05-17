@@ -7,7 +7,7 @@ import BlogCardLayout from './BlogCardLayout';
 const RecentFaveBlogs = async ({  }) => {
 	const query = FETCH_RECENT_FAVE_POSTS_QUERY;
 	const allPosts = await sanityClient.fetch(query);
-	console.log(allPosts[0].selectedPosts)
+	
 
 	return (
 		<div className='grid gap-8 lg:gap-16'>

@@ -1,5 +1,5 @@
 export const FETCH_RECENT_FAVE_POSTS_QUERY = `
-*[_type == "recentFaveBlogPosts"]{
+*[_type == "recentFavoritePosts"]{
     selectedPosts[]->{
       title,
       category,
@@ -11,5 +11,3 @@ export const FETCH_RECENT_FAVE_POSTS_QUERY = `
     }
   }
 `;
-
-
