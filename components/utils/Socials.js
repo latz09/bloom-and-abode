@@ -7,7 +7,7 @@ const Socials = ({ placement }) => {
 			className={`${placement === 'footer' ? 'flex gap-16 text-4xl' : 'grid gap-5 mr-5 text-3xl lg:text-5xl '}`}
 		>
 			<a
-				href='https://www.instagram.com/sidebysidecounseling/'
+				href='https://www.instagram.com/bloom_and_abode/'
 				target='_blank'
 				rel='noreferrer'
 			>

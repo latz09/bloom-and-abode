@@ -1,5 +1,5 @@
 import logo1 from '@/public/images/logos/just-text.png';
-import logo2 from '@/public/images/logos/house-transparent.png';
+import logo2 from '@/public/images/logos/side-by-side-transparent-large.png';
 import Image from 'next/image';
 import Link from 'next/link';
 

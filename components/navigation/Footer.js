@@ -3,7 +3,8 @@ import brandingLogo from '@/public/images/logos/side-by-side-transparent-large.p
 import Image from 'next/image';
 import Link from 'next/link';
 import Socials from '../utils/Socials';
-import EmailSubscribe from './MobileComponents';
+import EmailSubscribe from '../utils/EmailSubscribe';
+
 
 const Footer = () => {
 	return (
@@ -16,7 +17,7 @@ const Footer = () => {
 				<NavLinks />
 			</div>
 			<div className='bg-dark text-light mt-12 lg:mt-16 grid place-items-center py-6'>
-				<Socials />
+			<Socials placement='footer' />
 			</div>
 		</div>
 	);
