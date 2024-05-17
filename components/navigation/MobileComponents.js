@@ -118,8 +118,8 @@ const EmailSubscribe = ({ color }) => {
 		<form onSubmit={handleSubmit} className='flex items-center space-x-6'>
 			<input
 				type='email'
-				placeholder='Enter your email'
-				className={`${color === 'dark' ? 'text-dark border-dark/40 bg-light focus:outline-none focus:border-dark/50 focus:bg-primary' : ' bg-primary text-dark  hover:bg-light'} px-4 py-2 border' font-bold`}
+				placeholder='Enter email'
+				className={`${color === 'dark' ? 'text-dark border-dark/40 bg-light focus:outline-none focus:border-dark/50 focus:bg-primary' : ' bg-primary text-dark  hover:bg-light'} px-2 py-2 border' font-bold`}
 				value={email}
 				onChange={(e) => setEmail(e.target.value)}
 				required
