@@ -2,6 +2,7 @@
 export const FETCH_SINGLE_POST_QUERY = (slug) => `
 *[_type == 'blogPost' && slug.current == "${slug}"][0] {
     title,
+    _id,
     category,
     "imageUrl": image.asset->url,
     date,

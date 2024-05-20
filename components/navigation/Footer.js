@@ -9,9 +9,9 @@ import EmailSubscribe from '../utils/EmailSubscribe';
 const Footer = () => {
 	return (
 		<div className='pt-12 bg-primary grid '>
-			<div className='mx-auto mb-16'>
+			{/* <div className='mx-auto mb-16'>
 				<EmailSubscribe color='dark'/>
-			</div>
+			</div> */}
 			<div className='max-w-5xl mx-auto grid gap-8 place-items-center'>
 				<Branding />
 				<NavLinks />
