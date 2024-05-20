@@ -18,6 +18,21 @@ export default async function sitemap() {
         {
             url: `https://www.bloomandabode.com/about`,
         },
+        {
+            url: `https://www.bloomandabode.com/home`,
+        },
+        {
+            url: `https://www.bloomandabode.com/garden`,
+        },
+        {
+            url: `https://www.bloomandabode.com/outdoor-living`,
+        },
+        {
+            url: `https://www.bloomandabode.com/parenting`,
+        },
+        {
+            url: `https://www.bloomandabode.com/shop`,
+        },
         ...postEntries,
     ]
 }
