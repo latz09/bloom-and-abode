@@ -80,8 +80,8 @@ const TopHalf = ({ closeMenu }) => {
 
 const BottomHalf = () => {
 	return (
-		<div className='flex flex-col place-items-center gap-12 pt-8'>
-			<EmailSubscribe />
+		<div className='flex flex-col place-items-center gap-12 py-8'>
+			{/* <EmailSubscribe /> */}
 
 			<div className='grid place-items-center '>
 				<Logo logoType='house' />
