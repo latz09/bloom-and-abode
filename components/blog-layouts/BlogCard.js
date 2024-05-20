@@ -12,7 +12,7 @@ const BlogCard = ({ category, title, image, id, priority, slug }) => {
 			role='link'
 			aria-label={`Read more about ${title}`}
 		>
-			<div
+			<motion.div
 				className=' '
 				initial={{ opacity: 0 }}
 				animate={{ opacity: 1 }}
@@ -43,7 +43,7 @@ const BlogCard = ({ category, title, image, id, priority, slug }) => {
 						<h3 className='font-semibold text-xl mx-6 lg:mx-0'>{title}</h3>
 					</div>
 				</div>
-			</div>
+			</motion.div>
 		</Link>
 	);
 };
