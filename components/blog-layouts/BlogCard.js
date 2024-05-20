@@ -1,16 +1,23 @@
-"use client"
+'use client';
 
 import { urlFor } from '@/lib/imageUrlBulder';
 import Image from 'next/image';
 import Link from 'next/link';
 import { FaLongArrowAltRight } from 'react-icons/fa';
-import {motion} from 'framer-motion';
+import { motion } from 'framer-motion';
 const BlogCard = ({ category, title, image, id, priority, slug }) => {
 	return (
-		<Link href={`/blog/${slug}`}>
-			<div className=' 'initial={{ opacity: 0 }}
-			animate={{ opacity: 1 }}
-			transition={{ delay: .05, duration: 1}} >
+		<Link
+			href={`/blog/${slug}`}
+			role='link'
+			aria-label={`Read more about ${title}`}
+		>
+			<div
+				className=' '
+				initial={{ opacity: 0 }}
+				animate={{ opacity: 1 }}
+				transition={{ delay: 0.05, duration: 1 }}
+			>
 				<div className='grid gap-4  bg-primary pb-4 lg:pb-0 lg:bg-light '>
 					<div className='relative '>
 						<div>
@@ -30,7 +37,9 @@ const BlogCard = ({ category, title, image, id, priority, slug }) => {
 						</div>
 					</div>
 					<div className='grid gap-2 bg-primary lg:bg-light pb-6 lg:pb-0'>
-						<p className='mx-4 lg:mx-0 font-bold tracking-wider uppercase'>{category}</p>
+						<p className='mx-4 lg:mx-0 font-bold tracking-wider uppercase'>
+							{category}
+						</p>
 						<h3 className='font-semibold text-xl mx-6 lg:mx-0'>{title}</h3>
 					</div>
 				</div>
