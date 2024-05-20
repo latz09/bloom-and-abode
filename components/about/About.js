@@ -18,7 +18,8 @@ const About = () => {
 				living space, indoors and out.`}
 			</p>
 			<div className="mt-4">
-			<ButtonLink href='/' title='View My Store ' /></div>
+			<ButtonLink href='/' title='View My Store ' role='link'
+					aria-label={`Go to the view my store page`} /></div>
 		</div>
 	);
 };

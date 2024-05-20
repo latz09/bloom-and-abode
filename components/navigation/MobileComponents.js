@@ -78,26 +78,31 @@ const TopHalf = ({ closeMenu }) => {
 	);
 };
 
-const BottomHalf = ({closeMenu}) => {
+const BottomHalf = ({ closeMenu }) => {
 	return (
 		<div className='flex flex-col place-items-center gap-12 py-8'>
 			{/* <EmailSubscribe /> */}
 
-			<div className='grid place-items-center ' onClick={closeMenu} >
+			<div className='grid place-items-center ' onClick={closeMenu}>
 				<Logo logoType='house' />
 			</div>
 		</div>
 	);
 };
 
-const NavLinks = ({ closeMenu}) => {
+const NavLinks = ({ closeMenu }) => {
 	return (
 		<div
 			className='grid grid-cols-2 gap-y-7  place-items-center  w-full '
 			onClick={closeMenu}
 		>
 			{navigationLinks.map((link) => (
-				<Link key={link.title} href={link.href}>
+				<Link
+					key={link.title}
+					href={link.href}
+					role='link'
+					aria-label={`Go to the ${link.title} category`}
+				>
 					<span className='text-lg font-bold hover:text-dark/70 transition duration-700 tracking-wider'>
 						{link.title}
 					</span>

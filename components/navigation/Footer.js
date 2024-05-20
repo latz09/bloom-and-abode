@@ -5,7 +5,6 @@ import Link from 'next/link';
 import Socials from '../utils/Socials';
 import EmailSubscribe from '../utils/EmailSubscribe';
 
-
 const Footer = () => {
 	return (
 		<div className='pt-12 bg-primary grid '>
@@ -17,7 +16,7 @@ const Footer = () => {
 				<NavLinks />
 			</div>
 			<div className='bg-dark text-light mt-12 lg:mt-16 grid place-items-center py-6'>
-			<Socials placement='footer' />
+				<Socials placement='footer' />
 			</div>
 		</div>
 	);
@@ -29,7 +28,8 @@ const NavLinks = () => {
 	return (
 		<div className='grid grid-cols-3 gap-y-6 lg:grid-cols-6 place-items-center  w-full '>
 			{navigationLinks.map((link) => (
-				<Link key={link.title} href={link.href}>
+				<Link key={link.title} href={link.href} role='link'
+				aria-label={`Go to the ${link.title} page`}>
 					<span className='lg:text-lg font-bold hover:text-dark/70 transition duration-700'>
 						{link.title}
 					</span>
@@ -42,7 +42,7 @@ const NavLinks = () => {
 const Branding = () => {
 	return (
 		<div className='flex items-center gap-2'>
-			<Link href='/'>
+			<Link href='/' role='link' aria-label={`Go to the home page`}>
 				<Image
 					src={brandingLogo}
 					alt='logo'
