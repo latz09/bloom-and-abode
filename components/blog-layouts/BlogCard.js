@@ -8,7 +8,7 @@ import {motion} from 'framer-motion';
 const BlogCard = ({ category, title, image, id, priority, slug }) => {
 	return (
 		<Link href={`/blog/${slug}`}>
-			<motion.div className=' 'initial={{ opacity: 0 }}
+			<div className=' 'initial={{ opacity: 0 }}
 			animate={{ opacity: 1 }}
 			transition={{ delay: .05, duration: 1}} >
 				<div className='grid gap-4  bg-primary pb-4 lg:pb-0 lg:bg-light '>
@@ -34,7 +34,7 @@ const BlogCard = ({ category, title, image, id, priority, slug }) => {
 						<h3 className='font-semibold text-xl mx-6 lg:mx-0'>{title}</h3>
 					</div>
 				</div>
-			</motion.div>
+			</div>
 		</Link>
 	);
 };
