@@ -15,7 +15,7 @@ const gardenPage = async () => {
 		_id
 	}`
 	const data = await sanityClient.fetch(query, { category });
-	console.log(data)
+	
 	return (
 		<CategoryPageWrapper className='max-w-7xl mx-auto grid gap-12 my-8'>
 			<FeaturedBlog category={category.toLowerCase()} />

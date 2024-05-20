@@ -5,7 +5,7 @@ import { urlFor } from '@/lib/imageUrlBulder';
 import { formatDate } from '@/lib/formatDate';
 
 const BlogPostLayout = ({ data }) => {
-	console.log(data)
+	
 	const formattedDate = formatDate();
 	return (
 		<div className='max-w-4xl mx-auto grid gap-12 pb-16 mt-8 lg:mt-12'>

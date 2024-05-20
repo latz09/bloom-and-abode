@@ -24,7 +24,7 @@ const FeaturedBlog = async ({ category }) => {
 
 	const formatedDate = formatDate()
 
-	// console.log(featuredPost[0].featuredPost)
+	
 
 	return (
 		<div className='max-w-7xl mx-auto grid gap-12 lg:gap-20 pb-16 '>
