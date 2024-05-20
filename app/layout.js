@@ -6,6 +6,20 @@ import Socials from '@/components/utils/Socials';
 import Footer from '@/components/navigation/Footer';
 
 const playfairDisplay = Playfair_Display({ subsets: ['latin'] });
+
+export const metadata = {
+	metadataBase: new URL('https://www.bloomandabode.com'),
+	title: {
+		default: 'Bloom and Abode - Home, Garden, & Beyond',
+		template: `%s | Bloom and Abode`,
+	},
+	description:
+		'Discover the best in home and garden with Bloom & Abode! Join a savvy mom of two as she shares expertly curated products and tips for creating a beatuiful, effortless living space.  Whether your are looking to simplify your indoor or enhance your outdoor, we have you covered',
+	twitter: {
+		card: 'summary_large_image',
+	},
+};
+
 const RootLayout = ({ children }) => {
 	return (
 		<html lang='en'>
@@ -14,7 +28,7 @@ const RootLayout = ({ children }) => {
 					<Navbar />
 				</div>
 				<div className='hidden lg:block h-14 bg-primary'></div>
-				
+
 				<div>{children}</div>
 				<Footer />
 			</body>

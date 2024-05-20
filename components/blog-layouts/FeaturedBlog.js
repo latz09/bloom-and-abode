@@ -12,7 +12,7 @@ import { formatDate } from '@/lib/formatDate';
 async function getFeaturedPost(category) {
 	const query = FETCH_FEATURED_POST_QUERY;
 	const data = await sanityClient.fetch(query, { category });
-console.log(data)
+
 	return data;
 }
 
