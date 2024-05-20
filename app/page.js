@@ -29,7 +29,7 @@ export default async function Home() {
 			<div className='grid gap-16 lg:gap-32 lg:pb-24'>
 				<BlogCardLayout data={data} priority={true} />
 				<div className='mt-12'>
-					<FeaturedBlog category='landing'/>
+					<FeaturedBlog category='landing '/>
 				</div>
 				<About />
 				<RecentFaveBlogs needLink={true} />
