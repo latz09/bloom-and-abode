@@ -12,7 +12,7 @@ import { formatDate } from '@/lib/formatDate';
 async function getFeaturedPost(category) {
 	const query = FETCH_FEATURED_POST_QUERY;
 	const data = await sanityClient.fetch(query, { category });
-
+console.log(data)
 	return data;
 }
 
@@ -23,6 +23,8 @@ const FeaturedBlog = async ({ category }) => {
 		featuredPost[0].featuredPost;
 
 	const formatedDate = formatDate()
+
+	// console.log(featuredPost[0].featuredPost)
 
 	return (
 		<div className='max-w-7xl mx-auto grid gap-12 lg:gap-20 pb-16 '>
