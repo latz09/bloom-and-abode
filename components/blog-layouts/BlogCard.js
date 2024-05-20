@@ -37,10 +37,10 @@ const BlogCard = ({ category, title, image, id, priority, slug }) => {
 						</div>
 					</div>
 					<div className='grid gap-2 bg-primary lg:bg-light pb-6 lg:pb-0'>
-						<p className='mx-4 lg:mx-0 font-bold tracking-wider uppercase'>
+						<category className='mx-4 lg:mx-0 font-bold tracking-wider uppercase'>
 							{category}
-						</p>
-						<h3 className='font-semibold text-xl mx-6 lg:mx-0'>{title}</h3>
+						</category>
+						<h2 className='font-semibold text-xl mx-6 lg:mx-0'>{title}</h2>
 					</div>
 				</div>
 			</motion.div>

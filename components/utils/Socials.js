@@ -10,6 +10,7 @@ const Socials = ({ placement }) => {
 				href='https://www.instagram.com/bloom_and_abode/'
 				target='_blank'
 				rel='noreferrer'
+				aria-label={`Go to the instagram account of Bloom and Abode`}
 			>
 				<CiInstagram />
 			</a>
@@ -17,6 +18,7 @@ const Socials = ({ placement }) => {
 				href='https://pin.it/6OzQynPrw'
 				target='_blank'
 				rel='noreferrer'
+				aria-label={`Go to the pinterest account of Bloom and Abode`}
 			>
 				<PiPinterestLogoThin />
 			</a>
