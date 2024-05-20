@@ -30,10 +30,10 @@ export default BlogPostLayout;
 const BlogHeadiing = ({ title, date, image, category, alt }) => {
 	return (
 		<div className='grid gap-4 place-items-center '>
-			<div className='grid gap-4 place-items-center mx-2'>
-				<h4>{category}</h4>
+			<div className='grid gap-4 place-items-center mx-2 '>
+				<h4 className=" w-full text-center">{category}</h4>
 				<Heading title={title} />
-				<span className='text-xl lg:text-2xl mb-4'>{date}</span>
+				<span className='text-xl lg:text-2xl mb-4 w-full text-center'>{date}</span>
 			
 			</div>
 			<Image

@@ -50,7 +50,7 @@ export const MenuModal = ({ closeMenu }) => {
 				transition={{ duration: 0.5 }}
 				className='py-6 flex justify-center items-center bg-primary '
 			>
-				<BottomHalf />
+				<BottomHalf closeMenu={closeMenu} />
 			</motion.div>
 		</motion.div>
 	);
@@ -78,12 +78,12 @@ const TopHalf = ({ closeMenu }) => {
 	);
 };
 
-const BottomHalf = () => {
+const BottomHalf = ({closeMenu}) => {
 	return (
 		<div className='flex flex-col place-items-center gap-12 py-8'>
 			{/* <EmailSubscribe /> */}
 
-			<div className='grid place-items-center '>
+			<div className='grid place-items-center ' onClick={closeMenu} >
 				<Logo logoType='house' />
 			</div>
 		</div>
