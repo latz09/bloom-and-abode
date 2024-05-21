@@ -88,7 +88,7 @@ const BlogItem = ({
 	return (
 		<div className='py-4 border-t-2  border-primary grid place-items-center'>
 			<span className='text-7xl text-primary mb-3'>{index + 1}</span>
-			<p className='text-3xl lg:text-5xl mb-8 text-center lg:text-start'>
+			<p className='text-3xl lg:text-5xl mb-8 text-center lg:text-start px-3'>
 				{title}
 			</p>
 			<div className='my-4 grid lg:grid-cols-2 gap-8 lg:gap-16'>
