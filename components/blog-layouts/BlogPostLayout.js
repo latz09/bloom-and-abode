@@ -5,7 +5,6 @@ import { urlFor } from '@/lib/imageUrlBulder';
 import { formatDate } from '@/lib/formatDate';
 
 const BlogPostLayout = ({ data }) => {
-	
 	const formattedDate = formatDate();
 	return (
 		<div className='max-w-4xl mx-auto grid gap-12 pb-16 mt-8 lg:mt-12'>
@@ -21,6 +20,7 @@ const BlogPostLayout = ({ data }) => {
 				subOpening={data.subOpening}
 			/>
 			<BlogItems items={data.items} alt={data.slug.current} />
+			<Closing closing={data.closing} />
 		</div>
 	);
 };
@@ -31,18 +31,13 @@ const BlogHeadiing = ({ title, date, image, category, alt }) => {
 	return (
 		<div className='grid gap-4 place-items-center '>
 			<div className='grid gap-4 place-items-center mx-2 '>
-				<h4 className=" w-full text-center">{category}</h4>
+				<h4 className=' w-full text-center'>{category}</h4>
 				<Heading title={title} />
-				<span className='text-xl lg:text-2xl mb-4 w-full text-center'>{date}</span>
-			
+				<span className='text-xl lg:text-2xl mb-4 w-full text-center'>
+					{date}
+				</span>
 			</div>
-			<Image
-				src={image}
-				alt={alt}
-				priority={true}
-				width={550}
-				height={550}
-			/>
+			<Image src={image} alt={alt} priority={true} width={550} height={550} />
 			<p className=' mt-2 mx-2 text-center  '>{title}</p>
 		</div>
 	);
@@ -58,6 +53,7 @@ const BlogOpening = ({ mainOpening, subOpening }) => {
 };
 
 const BlogItems = ({ items, alt }) => {
+	
 	return (
 		<div className='grid gap-16'>
 			{items.map((item, index) => (
@@ -69,6 +65,8 @@ const BlogItems = ({ items, alt }) => {
 						alt={alt}
 						price={item.price}
 						blurb={item.blurb}
+						href={item.affiliateLink}
+						imageCredit={item.imageCredit}
 					/>
 				</div>
 			))}
@@ -76,7 +74,16 @@ const BlogItems = ({ items, alt }) => {
 	);
 };
 
-const BlogItem = ({ title, index, image, price, blurb, alt }) => {
+const BlogItem = ({
+	title,
+	index,
+	image,
+	price,
+	blurb,
+	alt,
+	href,
+	imageCredit,
+}) => {
 	return (
 		<div className='py-4 border-t-2  border-primary grid place-items-center'>
 			<span className='text-7xl text-primary mb-3'>{index + 1}</span>
@@ -84,21 +91,42 @@ const BlogItem = ({ title, index, image, price, blurb, alt }) => {
 				{title}
 			</p>
 			<div className='my-4 grid lg:grid-cols-2 gap-8 lg:gap-16'>
-				<Image
-					src={urlFor(image).url()}
-					alt={alt}
-					width={550}
-					height={550}
-					className='shadow-md lg:shadow-lg shadow-primary/50 place-self-center'
-				/>
+				<div>
+					<a
+						href={href}
+						aria-label={`Learn more about ${title} now`}
+						target='_blank'
+						rel='noopener noreferrer'
+					>
+						<Image
+							src={urlFor(image).url()}
+							alt={alt}
+							width={550}
+							height={550}
+							className='shadow-md lg:shadow-lg shadow-primary/50 place-self-center'
+						/>
+						<div className='text-sm lg:text-base text-center mt-2 opacity-70'>
+							{imageCredit}
+						</div>
+					</a>
+				</div>
 				<div className='grid place-items-center gap-8'>
 					<span className='text-3xl'>{price}</span>
 					<p className='leading-8 lg:text-justify px-3 lg:px-0 text-center mb-4'>
 						{blurb}
 					</p>
-					<ButtonLink title='Buy Now' href={'/'} />
+					<ButtonLink title='Buy Now' href={href} external={true} />
 				</div>
 			</div>
+		</div>
+	);
+};
+
+const Closing = ({ closing }) => {
+	return (
+		<div className='text-darkBlog mx-3 lg:mx-0 text-center '>
+			<p className='text-lg leading-8 '>{closing}</p>
+			
 		</div>
 	);
 };
