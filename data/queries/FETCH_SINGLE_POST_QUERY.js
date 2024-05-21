@@ -17,6 +17,8 @@ export const FETCH_SINGLE_POST_QUERY = (slug) => `
         blurb,
         "affiliateLink": affiliateLink,
         imageCredit,
-    }
+    },
+    closing
+
 }
 `;
