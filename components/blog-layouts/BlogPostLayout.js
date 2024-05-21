@@ -126,7 +126,7 @@ const BlogItem = ({
 const Closing = ({ closing }) => {
 	return (
 		<div className='text-darkBlog mx-3 lg:mx-0 text-center '>
-			<p className='text-lg leading-8 '>{closing}</p>
+			<p className='text-lg leading-8 font-bold'>{closing}</p>
 			
 		</div>
 	);
