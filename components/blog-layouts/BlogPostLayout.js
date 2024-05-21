@@ -8,7 +8,7 @@ const BlogPostLayout = ({ data }) => {
 	const formattedDate = formatDate();
 	
 	return (
-		<div className='max-w-4xl mx-auto grid gap-12 pb-16 mt-8 lg:mt-12'>
+		<div className='max-w-4xl mx-auto grid gap-12 pb-16 mt-5 lg:mt-12'>
 			<BlogHeadiing
 				title={data.title}
 				date={formattedDate}
