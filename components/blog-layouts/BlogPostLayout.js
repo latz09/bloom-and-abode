@@ -6,7 +6,7 @@ import { formatDate } from '@/lib/formatDate';
 
 const BlogPostLayout = ({ data }) => {
 	const formattedDate = formatDate();
-	
+	console.log(data.imageUrl);
 	return (
 		<div className='max-w-4xl mx-auto grid gap-12 pb-16 mt-5 lg:mt-12'>
 			<BlogHeadiing
