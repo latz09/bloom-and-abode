@@ -4,6 +4,7 @@ export const FETCH_ALL_POSTS_QUERY = `
     category,
     "currentSlug":slug.current,
     "imageUrl": image.asset->url,
+    mainImageCredit,
     id
   }
 `;

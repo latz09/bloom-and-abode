@@ -13,6 +13,7 @@ const BlogPostLayout = ({ data }) => {
 				title={data.title}
 				date={formattedDate}
 				image={data.imageUrl}
+				mainImageCredit={data.mainImageCredit}
 				alt={data.slug.current}
 				category={data.category}
 			/>
@@ -28,7 +29,7 @@ const BlogPostLayout = ({ data }) => {
 
 export default BlogPostLayout;
 
-const BlogHeadiing = ({ title, date, image, category, alt }) => {
+const BlogHeadiing = ({ title, date, image, category, alt, mainImageCredit }) => {
 	return (
 		<div className='grid gap-4 place-items-center '>
 			<div className='grid gap-4 place-items-center mx-2 '>
@@ -39,7 +40,11 @@ const BlogHeadiing = ({ title, date, image, category, alt }) => {
 				</span>
 			</div>
 			<Image src={image} alt={alt} priority={true} width={550} height={550} />
-			<p className=' mt-2 mx-2 text-center  '>{title}</p>
+			<div className="grid gap-4 mt-1 text-center">
+				<p className='text-sm'>{mainImageCredit}</p>
+				<p className='text-sm'>{title}</p>
+			</div>
+			
 		</div>
 	);
 };
@@ -88,7 +93,7 @@ const BlogItem = ({
 	return (
 		<div className='py-4 border-t-2  border-primary grid place-items-center'>
 			<span className='text-7xl text-primary mb-3'>{index + 1}</span>
-			<p className='text-3xl lg:text-5xl mb-8 text-center lg:text-start px-3'>
+			<p className='text-3xl lg:text-5xl mb-8 text-center lg:text-start px-3	'>
 				{title}
 			</p>
 			<div className='my-4 grid lg:grid-cols-2 gap-8 lg:gap-16'>

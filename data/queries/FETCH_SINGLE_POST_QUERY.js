@@ -4,6 +4,7 @@ export const FETCH_SINGLE_POST_QUERY = (slug) => `
     title,
     _id,
     category,
+    mainImageCredit,
     "imageUrl": image.asset->url,
     date,
     mainOpening,
