@@ -26,7 +26,7 @@ const Modal = ({ isOpen, image, title, onClose }) => {
 					className='flex-grow flex flex-col justify-between relative'
 					style={{ backgroundColor: color }}
 				>
-					<Image src={image} alt={title} width={850} height={850} />
+					<Image src={image} alt={title} width={850} height={850} priority={true} />
 					<div
 						className={`flex flex-col justify-between tracking-widest ${textColor} h-full `}
 					>
