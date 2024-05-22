@@ -12,7 +12,7 @@ const BlogCard = ({
 	id,
 	priority,
 	slug,
-	imageCredit,
+	
 }) => {
 	return (
 		<Link
@@ -42,11 +42,7 @@ const BlogCard = ({
 							<div className='lg:hidden absolute -bottom-4 right-0  mr-10 text-lg  bg-dark/70 rounded-full text-light p-3 shadow-lg shadow-dark/30 z-50'>
 								<FaLongArrowAltRight />
 							</div>
-							{imageCredit && (
-								<div className=' absolute -bottom-0 left-0  text-dark text-xs px-4 pt-4 bg-gradient-to-t from-primary via-primary/90 to-primary/0 w-full'>
-									{imageCredit}
-								</div>
-							)}
+							
 						</div>
 					</div>
 					<div className='grid gap-2 bg-primary lg:bg-light pb-6 lg:pb-0'>
