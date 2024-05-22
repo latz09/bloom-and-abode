@@ -41,12 +41,12 @@ const Modal = ({ isOpen, image, title, onClose }) => {
 						</div>
 					</div>
 				</div>
-				<div className='h-[20vh] bg-darkBlog pt-2 pb-4 grid gap-3 place-items-center'>
+				<div className='h-[20vh] bg-darkBlog pt-2 pb-4 flex gap-4 justify-around items-center'>
 					<button
 						onClick={handleTextColorToggle}
-						className={` p-2 rounded hover:bg-gray-300 ${textColor === 'text-dark ' ? 'bg-dark text-dark' : 'bg-[#FFFDFB] text-dark'}`}
+						className={` py-1 px-4 text-xs shadow-lg shadow-primary/30  ${textColor === 'text-dark ' ? 'bg-dark text-light' : 'bg-[#FFFDFB] text-dark'}`}
 					>
-						Toggle Text Color
+						Text Color
 					</button>
 					<ColorToggle
 						currentColor={color}
