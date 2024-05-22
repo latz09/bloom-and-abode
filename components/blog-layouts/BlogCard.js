@@ -43,7 +43,7 @@ const BlogCard = ({
 								<FaLongArrowAltRight />
 							</div>
 							{imageCredit && (
-								<div className=' absolute -bottom-0 left-0 text-dark text-xs px-1 pt-4 bg-gradient-to-t from-primary via-primary/90 to-primary/0 w-full'>
+								<div className=' absolute -bottom-0 left-0  text-dark text-xs px-4 pt-4 bg-gradient-to-t from-primary via-primary/90 to-primary/0 w-full'>
 									{imageCredit}
 								</div>
 							)}
