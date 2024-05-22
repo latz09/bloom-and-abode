@@ -33,7 +33,7 @@ export default async function Home() {
 				</div>
 				<About />
 				<RecentFaveBlogs needLink={true} />
-				<AmazonStore />
+				{/* <AmazonStore /> */}
 			</div>
 		</main>
 	);
