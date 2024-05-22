@@ -6,11 +6,14 @@ import Heading from '../utils/typography';
 
 const Modal = ({ isOpen, image, title, onClose }) => {
 	const [color, setColor] = useState('#CAA58B'); // Default color
-
+	const [textColor, setTextColor] = useState('text-[#FFFDFB]');
 	if (!isOpen) return null;
 
 	const handleColorChange = (newColor) => {
 		setColor(newColor);
+	};
+	const handleTextColorToggle = () => {
+		setTextColor(textColor === 'text-dark' ? 'text-[#FFFDFB]' : 'text-dark');
 	};
 
 	const colorOptions = ['#CAA58B', '#D0DACF', '#CDD19F']; // Define color options
@@ -23,17 +26,12 @@ const Modal = ({ isOpen, image, title, onClose }) => {
 					className='flex-grow flex flex-col justify-between relative'
 					style={{ backgroundColor: color }}
 				>
-					<Image
-						src={image}
-						alt={title}
-						width={850}
-						height={850}
-						className=''
-					/>
-
-					<div className='flex flex-col justify-between  tracking-widest  text-light  h-full '>
-						<div className='grid items-center h-full  '>
-							<div className="m-6 mr-10 grid gap-2 ">
+					<Image src={image} alt={title} width={850} height={850} />
+					<div
+						className={`flex flex-col justify-between tracking-widest ${textColor} h-full `}
+					>
+						<div className='grid items-center h-full '>
+							<div className='m-6 mr-10 grid gap-2 '>
 								<h3 className='text-4xl leading-[3rem] lg:text-6xl'>{title}</h3>
 								<span className='font-semibold'>LEARN MORE</span>
 							</div>
@@ -43,11 +41,19 @@ const Modal = ({ isOpen, image, title, onClose }) => {
 						</div>
 					</div>
 				</div>
-				<ColorToggle
-					currentColor={color}
-					onColorChange={handleColorChange}
-					colors={colorOptions}
-				/>
+				<div className='h-[20vh] bg-darkBlog pt-2 pb-4 grid gap-3 place-items-center'>
+					<button
+						onClick={handleTextColorToggle}
+						className={` p-2 rounded hover:bg-gray-300 ${textColor === 'text-dark ' ? 'bg-dark text-dark' : 'bg-[#FFFDFB] text-dark'}`}
+					>
+						Toggle Text Color
+					</button>
+					<ColorToggle
+						currentColor={color}
+						onColorChange={handleColorChange}
+						colors={colorOptions}
+					/>
+				</div>
 			</div>
 		</div>
 	);
@@ -65,15 +71,14 @@ const CloseButton = ({ onClick }) => {
 		</div>
 	);
 };
-
 const ColorToggle = ({ currentColor, onColorChange, colors }) => {
 	return (
-		<div className='flex justify-center items-center h-[20vh] bg-darkBlog p-4'>
+		<div className='flex justify-center items-center '>
 			{colors.map((color) => (
 				<button
 					key={color}
 					style={{ backgroundColor: color }}
-					className='rounded-full h-10 w-10 mx-2'
+					className={`rounded-full h-10 w-10 mx-2 shadow shadow-primary/30`}
 					onClick={() => onColorChange(color)}
 				></button>
 			))}
