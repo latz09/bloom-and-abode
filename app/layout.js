@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react';
 import './globals.css';
 import Navbar from '../components/navigation/Navbar';
 import { Playfair_Display } from 'next/font/google';
@@ -30,6 +31,7 @@ const RootLayout = ({ children }) => {
 				<div className='hidden lg:block h-14 bg-primary'></div>
 
 				<div>{children}</div>
+				<Analytics />
 				<Footer />
 			</body>
 		</html>
