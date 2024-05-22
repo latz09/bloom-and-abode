@@ -35,7 +35,7 @@ const Modal = ({ isOpen, image, title, onClose }) => {
 								<h3 className='text-4xl leading-[3rem] lg:text-6xl'>{title}</h3>
 								<span className='font-semibold'>LEARN MORE</span>
 							</div>
-                            <div className='grid place-items-center py-2 bg-[#F1E9DE] text-dark text-xl tracking-widest mb-3  '>
+                            <div className='grid place-items-center py-2 bg-[#F1E9DE] text-dark text-xl tracking-widest  '>
 							www.BloomAndAbode.com
 						</div>
 						</div>
