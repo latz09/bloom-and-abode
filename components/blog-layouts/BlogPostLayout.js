@@ -60,7 +60,7 @@ const BlogHeadiing = ({
 						description={mainOpening}
 					/>
 				</div> */}
-				<p className=' font-bold opacity-80 mt-2'>{title}</p>
+				<p className=' font-bold opacity-80 '>{title}</p>
 			</div>
 		</div>
 	);
