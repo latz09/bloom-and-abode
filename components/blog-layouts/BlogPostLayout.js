@@ -3,10 +3,12 @@ import Heading from '../utils/typography';
 import ButtonLink from '../utils/ButtonLink';
 import { urlFor } from '@/lib/imageUrlBulder';
 import { formatDate } from '@/lib/formatDate';
+import SocialPost from '@/app/admin/social-posts/lovely-day/page';
+import ShareButtons from '../utils/ShareButtons';
 
 const BlogPostLayout = ({ data }) => {
 	const formattedDate = formatDate();
-	console.log(data.imageUrl);
+
 	return (
 		<div className='max-w-4xl mx-auto grid gap-12 pb-16 mt-5 lg:mt-12'>
 			<BlogHeadiing
@@ -16,6 +18,8 @@ const BlogPostLayout = ({ data }) => {
 				mainImageCredit={data.mainImageCredit}
 				alt={data.slug.current}
 				category={data.category}
+				slug={data.slug.current}
+				mainOpening={data.mainOpening}
 			/>
 			<BlogOpening
 				mainOpening={data.mainOpening}
@@ -29,7 +33,16 @@ const BlogPostLayout = ({ data }) => {
 
 export default BlogPostLayout;
 
-const BlogHeadiing = ({ title, date, image, category, alt, mainImageCredit }) => {
+const BlogHeadiing = ({
+	title,
+	date,
+	image,
+	category,
+	alt,
+	mainImageCredit,
+	slug,
+	mainOpening
+}) => {
 	return (
 		<div className='grid gap-4 place-items-center '>
 			<div className='grid gap-4 place-items-center mx-2 '>
@@ -40,11 +53,15 @@ const BlogHeadiing = ({ title, date, image, category, alt, mainImageCredit }) =>
 				</span>
 			</div>
 			<Image src={image} alt={alt} priority={true} width={550} height={550} />
-			<div className="grid gap-4 mt-1 text-center">
-				<p className='text-sm'>{mainImageCredit}</p>
-				<p className='text-sm'>{title}</p>
+			<div className='grid gap-4 mt-1 text-center'>
+				<p className='text-sm opacity-80 mb-2'>{mainImageCredit}</p>
+				{/* <div>
+					<ShareButtons slug={slug} imageSrc={image}
+						description={mainOpening}
+					/>
+				</div> */}
+				<p className=' font-bold opacity-80 mt-2'>{title}</p>
 			</div>
-			
 		</div>
 	);
 };
@@ -59,7 +76,6 @@ const BlogOpening = ({ mainOpening, subOpening }) => {
 };
 
 const BlogItems = ({ items, alt }) => {
-	
 	return (
 		<div className='grid gap-16'>
 			{items.map((item, index) => (
@@ -132,7 +148,6 @@ const Closing = ({ closing }) => {
 	return (
 		<div className='text-darkBlog mx-3 lg:mx-0 text-center '>
 			<p className='text-lg leading-8 font-bold'>{closing}</p>
-			
 		</div>
 	);
 };
