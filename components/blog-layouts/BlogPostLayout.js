@@ -27,6 +27,7 @@ const BlogPostLayout = ({ data }) => {
 			/>
 			<BlogItems items={data.items} alt={data.slug.current} />
 			<Closing closing={data.closing} />
+			<span className="text-center italic opacity-60">This post may containt affiliate links</span>
 		</div>
 	);
 };
