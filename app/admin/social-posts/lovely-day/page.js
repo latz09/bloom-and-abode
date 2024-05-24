@@ -1,3 +1,4 @@
+
 import SocialPostListing from '@/components/admin/SocialPostListings';
 import { FETCH_ALL_POSTS_QUERY } from '@/data/queries/FETCH_ALL_POSTS_QUERY';
 import { sanityClient } from '@/lib/sanityConnection';
@@ -10,7 +11,7 @@ const SocialPost = async () => {
 	
 
 	return (
-		<div className='grid gap-2 bg-primary/80 py-12'>
+		<div className='grid gap-2 bg-primary/80  py-[.30001rem'>
 			{data.map((post, index) => {
 				return (
 					<SocialPostListing
@@ -27,3 +28,5 @@ const SocialPost = async () => {
 };
 
 export default SocialPost;
+
+export const revalidate = 10;
