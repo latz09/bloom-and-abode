@@ -11,11 +11,11 @@ const playfairDisplay = Playfair_Display({ subsets: ['latin'] });
 export const metadata = {
 	metadataBase: new URL('https://www.bloomandabode.com'),
 	title: {
-		default: 'Bloom and Abode - Home, Garden, & Beyond',
-		template: `%s | Bloom and Abode`,
+		default: 'Bloom & Abode - Home, Garden, & Beyond',
+		template: `%s | Bloom & Abode`,
 	},
 	description:
-		'Discover the best in home and garden with Bloom & Abode! Join a savvy mom of two as she shares expertly curated products and tips for creating a beatuiful, effortless living space.  Whether your are looking to simplify your indoor or enhance your outdoor, we have you covered',
+		'Discover the best in home, garden, and beyond with Bloom & Abode! Join a savvy mom of two as she shares expertly curated products and tips for creating a beatutiful, effortless living space.',
 	twitter: {
 		card: 'summary_large_image',
 	},
