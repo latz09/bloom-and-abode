@@ -5,6 +5,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { FaLongArrowAltRight } from 'react-icons/fa';
 import { motion } from 'framer-motion';
+import backUpImage from '@/public/images/logos/stacked.png';
 const BlogCard = ({
 	category,
 	title,
@@ -29,16 +30,16 @@ const BlogCard = ({
 				<div className='grid gap-4  bg-primary pb-4 lg:pb-0 lg:bg-light '>
 					<div className='relative '>
 						<div>
-							{image && (
+							
 								<Image
-									src={urlFor(image).url()} // This will fetch the correct URL from Sanity
+									src={image ? urlFor(image).url() : backUpImage} // This will fetch the correct URL from Sanity
 									alt={title}
 									className='rounded-sm shadow shadow-primary/50 mx-auto'
 									height={550}
 									width={550}
 									priority={priority}
 								/>
-							)}
+							
 							<div className='lg:hidden absolute -bottom-4 right-0  mr-10 text-lg  bg-dark/70 rounded-full text-light p-3 shadow-lg shadow-dark/30 z-50'>
 								<FaLongArrowAltRight />
 							</div>
