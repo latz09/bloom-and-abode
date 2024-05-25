@@ -1,10 +1,10 @@
 export const navigationLinks = [
     {
-        title: "Home",
+        title: "For the Home",
         href: "/home",
     },
     {
-        title: "Garden",
+        title: "In the Garden",
         href: "/garden",
     },
     {
