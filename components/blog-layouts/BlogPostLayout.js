@@ -57,7 +57,7 @@ const BlogHeadiing = ({
 				</span>
 			</div>
 
-			<Image src={image} alt={alt} priority={true} width={550} height={550} />
+			<Image src={image ? image : ''} alt={alt} priority={true} width={550} height={550} />
 
 			<div className='grid gap-4 mt-1 text-center'>
 				<p className='text-sm opacity-80 mb-2'>{mainImageCredit}</p>
