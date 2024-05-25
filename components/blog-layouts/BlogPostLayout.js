@@ -5,6 +5,7 @@ import { urlFor } from '@/lib/imageUrlBulder';
 import { formatDate } from '@/lib/formatDate';
 import SocialPost from '@/app/admin/social-posts/lovely-day/page';
 import ShareButtons from '../utils/ShareButtons';
+import backUpImage from '@/public/images/logos/stacked.png';
 
 const BlogPostLayout = ({ data }) => {
 	const formattedDate = formatDate();
@@ -57,7 +58,7 @@ const BlogHeadiing = ({
 				</span>
 			</div>
 
-			<Image src={image ? image : ''} alt={alt} priority={true} width={550} height={550} />
+			<Image src={image ? image : backUpImage} alt={alt} priority={true} width={550} height={550} />
 
 			<div className='grid gap-4 mt-1 text-center'>
 				<p className='text-sm opacity-80 mb-2'>{mainImageCredit}</p>
