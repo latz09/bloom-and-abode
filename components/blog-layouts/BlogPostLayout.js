@@ -27,7 +27,9 @@ const BlogPostLayout = ({ data }) => {
 			/>
 			<BlogItems items={data.items} alt={data.slug.current} />
 			<Closing closing={data.closing} />
-			<span className="text-center italic opacity-60">This post may contain affiliate links</span>
+			<span className='text-center italic opacity-60'>
+				This post may contain affiliate links
+			</span>
 		</div>
 	);
 };
@@ -42,8 +44,9 @@ const BlogHeadiing = ({
 	alt,
 	mainImageCredit,
 	slug,
-	mainOpening
+	mainOpening,
 }) => {
+	console.log(image)
 	return (
 		<div className='grid gap-4 place-items-center '>
 			<div className='grid gap-4 place-items-center mx-2 '>
@@ -53,7 +56,10 @@ const BlogHeadiing = ({
 					{date}
 				</span>
 			</div>
-			<Image src={image} alt={alt} priority={true} width={550} height={550} />
+			{image && (
+				<Image src={image} alt={alt} priority={true} width={550} height={550} />
+			)}
+
 			<div className='grid gap-4 mt-1 text-center'>
 				<p className='text-sm opacity-80 mb-2'>{mainImageCredit}</p>
 				{/* <div>
