@@ -46,7 +46,7 @@ const BlogHeadiing = ({
 	slug,
 	mainOpening,
 }) => {
-	console.log(image)
+	console.log(image);
 	return (
 		<div className='grid gap-4 place-items-center '>
 			<div className='grid gap-4 place-items-center mx-2 '>
@@ -56,9 +56,8 @@ const BlogHeadiing = ({
 					{date}
 				</span>
 			</div>
-			{image && (
-				<Image src={image} alt={alt} priority={true} width={550} height={550} />
-			)}
+
+			<Image src={image} alt={alt} priority={true} width={550} height={550} />
 
 			<div className='grid gap-4 mt-1 text-center'>
 				<p className='text-sm opacity-80 mb-2'>{mainImageCredit}</p>
