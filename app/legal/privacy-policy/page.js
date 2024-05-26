@@ -56,7 +56,7 @@ const PrivacyPolicy = () => {
 				<h2 className={h2}>Cookies and Tracking Technologies</h2>
 				<p className={p}>
 					Our website uses cookies primarily for the purpose of enhancing the
-					user experience and analyzing site performance through Vercel's
+					user experience and analyzing site performance through Vercels
 					analytics tools. These tools help us understand how our site is being
 					used and enable us to improve our services.
 				</p>
@@ -91,7 +91,7 @@ const PrivacyPolicy = () => {
 				</p>
 			</div>
 			<div className={section}>
-				<h2 className={h2}>Children’s Privacy</h2>
+				<h2 className={h2}>{`Children's Privacy`}</h2>
 				<p className={p}>
 					Our website does not address anyone under the age of 13. We do not
 					knowingly collect personally identifiable information from children

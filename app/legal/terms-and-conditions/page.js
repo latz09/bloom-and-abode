@@ -47,14 +47,14 @@ const TermsAndConditions = () => {
 			<div className={section}>
 				<h2 className={h2}>Hyperlinking to Our Content</h2>
 				<p className={p}>
-					The following organizations may link to our Website without prior
+					{`The following organizations may link to our Website without prior
 					written approval: government agencies, search engines, news
 					organizations, and online directory distributors. These organizations
 					may link to our home page, to publications, or to other Website
 					information so long as the link: (a) is not in any way deceptive; (b)
 					does not falsely imply sponsorship, endorsement or approval of the
 					linking party and its products and/or services; and (c) fits within
-					the context of the linking party’s site.
+					the context of the linking party's site.`}
 				</p>
 			</div>
 			<div className={section}>
