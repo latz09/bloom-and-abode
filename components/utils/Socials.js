@@ -7,7 +7,7 @@ const Socials = ({ placement }) => {
 			className={`${placement === 'footer' ? 'flex gap-16 text-4xl' : 'grid gap-5 mr-5 text-3xl lg:text-5xl '}`}
 		>
 			<a
-				href='https://www.instagram.com/bloom_and_abode/'
+				href='https://www.instagram.com/bloomandabode?igsh=MTcybWZ0MXplc29kMg=='
 				target='_blank'
 				rel='noreferrer'
 				aria-label={`Go to the instagram account of Bloom and Abode`}
