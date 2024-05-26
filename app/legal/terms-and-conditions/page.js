@@ -11,6 +11,7 @@ const TermsAndConditions = () => {
 	const h2 = 'font-bold text-lg';
 	const p = 'mx-2 lg:mx-4 lg:text-lg';
 	const section = 'grid gap-2';
+    const currentYear = new Date().getFullYear();
 
 	return (
 		<div className='max-w-5xl mx-auto grid gap-6 pt-12 pb-24 px-5'>
@@ -18,7 +19,7 @@ const TermsAndConditions = () => {
 			<div className={section}>
 				<h2 className={h2}>Copyright Notice</h2>
 				<p className={p}>
-					Copyright © 2023. All rights reserved. All content on this site (text,
+					Copyright © {currentYear}. All rights reserved. All content on this site (text,
 					graphics, logos, images, audio clips, digital downloads, and software)
 					is the property of Bloom and Abode or its content suppliers and
 					protected by international copyright laws.
