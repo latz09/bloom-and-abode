@@ -15,8 +15,9 @@ const Footer = () => {
 				<Branding />
 				<NavLinks />
 			</div>
-			<div className='bg-dark text-light mt-12 lg:mt-16 grid place-items-center py-6'>
+			<div className='bg-dark text-light mt-12 lg:mt-16 grid place-items-center gap-8 pt-6 pb-3'>
 				<Socials placement='footer' />
+				<LegalLinks />
 			</div>
 		</div>
 	);
@@ -28,8 +29,12 @@ const NavLinks = () => {
 	return (
 		<div className='grid grid-cols-3 gap-y-6 lg:grid-cols-6 place-items-center  w-full '>
 			{navigationLinks.map((link) => (
-				<Link key={link.title} href={link.href} role='link'
-				aria-label={`Go to the ${link.title} page`}>
+				<Link
+					key={link.title}
+					href={link.href}
+					role='link'
+					aria-label={`Go to the ${link.title} page`}
+				>
 					<span className='lg:text-lg font-bold hover:text-dark/70 transition duration-700'>
 						{link.title}
 					</span>
@@ -48,6 +53,31 @@ const Branding = () => {
 					alt='logo'
 					className='lg:w-2/3 px-2 lg:mx-auto'
 				/>
+			</Link>
+		</div>
+	);
+};
+
+const LegalLinks = () => {
+	return (
+		<div className='grid place-items-center gap-1 md:gap-8 md:flex md:items-center '>
+			<Link
+				href='/legal/privacy-policy'
+				role='link'
+				aria-label={`Go to the Privacy Policy page`}
+			>
+				<span className='text-sm lg:text-base tracking-wider text-light/70 hover:text-light transition duration-700'>
+					Privacy Policy
+				</span>
+			</Link>
+			<Link
+				href='/legal/terms-and-conditions'
+				role='link'
+				aria-label={`Go to the Terms and Conditions page`}
+			>
+				<span className='text-sm lg:text-base tracking-wider text-light/70 hover:text-light transition duration-700'>
+					Terms and Conditions
+				</span>
 			</Link>
 		</div>
 	);
