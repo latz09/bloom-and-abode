@@ -24,7 +24,7 @@ export const metadata = {
 const RootLayout = ({ children }) => {
 	return (
 		<html lang='en'>
-			<body className={`${playfairDisplay.className} text-dark`}>
+			<body className={`${playfairDisplay.className} text-darkBlog`}>
 				<div className='sticky top-0 z-50 py-4 shadow shadow-primary/30 bg-light '>
 					<Navbar />
 				</div>
