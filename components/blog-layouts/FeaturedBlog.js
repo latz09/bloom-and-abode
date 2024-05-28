@@ -1,11 +1,10 @@
 import Image from 'next/image';
 import Heading from '../utils/typography';
 import ButtonLink from '../utils/ButtonLink';
-import dummyImage from '@/public/images/dummy-data/dummy-blog-featured.webp';
 import { urlFor } from '@/lib/imageUrlBulder';
 import { FETCH_FEATURED_POST_QUERY } from '@/data/queries/FETCH_FEATURED_POST_QUERY';
 import { sanityClient } from '@/lib/sanityConnection';
-import Link from 'next/link';
+
 
 import { formatDate } from '@/lib/formatDate';
 
@@ -17,7 +16,7 @@ async function getFeaturedPost(category) {
 }
 
 const FeaturedBlog = async ({ category }) => {
-	console.log(category)
+	
 	const featuredPost = await getFeaturedPost('garden');
 	const { title, date, mainOpening, subOpening, imageUrl, slug } =
 		featuredPost[0].featuredPost;

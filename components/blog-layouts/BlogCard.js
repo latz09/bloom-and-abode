@@ -10,7 +10,6 @@ const BlogCard = ({
 	category,
 	title,
 	image,
-	id,
 	priority,
 	slug,
 	

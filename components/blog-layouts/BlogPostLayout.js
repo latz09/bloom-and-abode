@@ -47,7 +47,7 @@ const BlogHeadiing = ({
 	slug,
 	mainOpening,
 }) => {
-	console.log(image);
+	
 	return (
 		<div className='grid gap-4 place-items-center '>
 			<div className='grid gap-4 place-items-center mx-2 '>
