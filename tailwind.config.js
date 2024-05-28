@@ -11,7 +11,8 @@ module.exports = {
       secondary: '#BF0D3E',
       light: '#FDF8F4',
       dark: '#393738',
-      darkBlog: '#161515',
+      darkBlog: '#0E0D0D',
+      // #131212
     },
     extend: {
      

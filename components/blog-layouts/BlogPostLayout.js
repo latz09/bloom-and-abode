@@ -28,7 +28,7 @@ const BlogPostLayout = ({ data }) => {
 			/>
 			<BlogItems items={data.items} alt={data.slug.current} />
 			<Closing closing={data.closing} />
-			<span className='text-center italic opacity-60'>
+			<span className='text-center italic opacity-90'>
 				This post may contain affiliate links
 			</span>
 		</div>
@@ -114,13 +114,13 @@ const BlogItem = ({
 	imageCredit,
 }) => {
 	return (
-		<div className='py-4 border-t-2  border-primary grid place-items-center'>
+		<div className='py-4 border-t-2  border-primary grid place-items-center text-darkBlog'>
 			<span className='text-7xl text-primary mb-3'>{index + 1}</span>
 			<p className='text-3xl lg:text-5xl mb-8 text-center lg:text-start px-3	'>
 				{title}
 			</p>
 			<div className='my-4 grid lg:grid-cols-2 gap-8 lg:gap-16'>
-				<div>
+				<div className="grid place-items-center">
 					<a
 						href={href}
 						aria-label={`Learn more about ${title} now`}
