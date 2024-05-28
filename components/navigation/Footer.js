@@ -15,7 +15,7 @@ const Footer = () => {
 				<Branding />
 				<NavLinks />
 			</div>
-			<div className='bg-dark text-light mt-12 lg:mt-16 grid place-items-center gap-8 pt-6 pb-3'>
+			<div className='bg-dark text-light mt-12 lg:mt-16 grid place-items-center gap-8 pt-6 pb-4'>
 				<Socials placement='footer' />
 				<LegalLinks />
 			</div>
@@ -60,13 +60,13 @@ const Branding = () => {
 
 const LegalLinks = () => {
 	return (
-		<div className='grid place-items-center gap-1 md:gap-8 md:flex md:items-center '>
+		<div className='grid place-items-center gap-4 md:gap-8 md:flex md:items-center '>
 			<Link
 				href='/legal/privacy-policy'
 				role='link'
 				aria-label={`Go to the Privacy Policy page`}
 			>
-				<span className='text-sm lg:text-base tracking-wider text-light/70 hover:text-light transition duration-700'>
+				<span className='text-sm lg:text-base tracking-wider text-light/70 hover:text-light transition duration-700 p-2 lg:p-4 '>
 					Privacy Policy
 				</span>
 			</Link>
@@ -75,7 +75,7 @@ const LegalLinks = () => {
 				role='link'
 				aria-label={`Go to the Terms and Conditions page`}
 			>
-				<span className='text-sm lg:text-base tracking-wider text-light/70 hover:text-light transition duration-700'>
+				<span className='text-sm lg:text-base tracking-wider text-light/70 hover:text-light transition duration-700 p-2 lg:p-4 '>
 					Terms and Conditions
 				</span>
 			</Link>
