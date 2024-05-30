@@ -67,7 +67,7 @@ const BlogHeadiing = ({
 						description={mainOpening}
 					/>
 				</div> */}
-				<p className=' font-bold opacity-80 '>{title}</p>
+				<p className=' font-bold opacity-90 '>{title}</p>
 			</div>
 		</div>
 	);
@@ -75,7 +75,7 @@ const BlogHeadiing = ({
 
 const BlogOpening = ({ mainOpening, subOpening }) => {
 	return (
-		<div className='grid gap-4 text-darkBlog mx-3 lg:mx-0 text-center  '>
+		<div className='grid gap-4  mx-3 lg:mx-0 text-center  '>
 			<p className='text-lg leading-8'>{mainOpening}</p>
 			<p className='text-2xl  font-bold lg:mr-4 leading-8'>{subOpening}</p>
 		</div>
@@ -114,7 +114,7 @@ const BlogItem = ({
 	imageCredit,
 }) => {
 	return (
-		<div className='py-4 border-t-2  border-primary grid place-items-center text-darkBlog'>
+		<div className='py-4 border-t-2  border-primary grid place-items-center '>
 			<span className='text-7xl text-primary mb-3'>{index + 1}</span>
 			<p className='text-3xl lg:text-5xl mb-8 text-center lg:text-start px-3	'>
 				{title}
@@ -153,7 +153,7 @@ const BlogItem = ({
 
 const Closing = ({ closing }) => {
 	return (
-		<div className='text-darkBlog mx-3 lg:mx-0 text-center '>
+		<div className=' mx-3 lg:mx-0 text-center '>
 			<p className='text-lg leading-8 font-bold'>{closing}</p>
 		</div>
 	);

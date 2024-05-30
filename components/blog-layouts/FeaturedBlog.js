@@ -17,7 +17,7 @@ async function getFeaturedPost(category) {
 
 const FeaturedBlog = async ({ category }) => {
 	
-	const featuredPost = await getFeaturedPost('garden');
+	const featuredPost = await getFeaturedPost(category);
 	const { title, date, mainOpening, subOpening, imageUrl, slug } =
 		featuredPost[0].featuredPost;
 
