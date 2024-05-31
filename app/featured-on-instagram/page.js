@@ -28,7 +28,7 @@ const featuredOnInstagram = async () => {
 						<AnimateUp key={index}>
 							<div
 								key={index}
-								className='lg:hover:scale-95 transition duration-700 shadow-md shadow-dark/20 lg:hover:shadow-dark/80 '
+								className='lg:hover:scale-95 transition duration-700 hover:shadow-md hover:shadow-dark/20  '
 							>
 								<a
 									href={post.link}
