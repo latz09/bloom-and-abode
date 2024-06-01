@@ -39,6 +39,8 @@ export default async function BlogPost({ params }) {
 	const query = FETCH_SINGLE_POST_QUERY(slug);
 	const post = await sanityClient.fetch(query);
 
+
+
 	
 	
 	return (

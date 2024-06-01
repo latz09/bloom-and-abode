@@ -9,6 +9,7 @@ import backUpImage from '@/public/images/logos/stacked.png';
 
 const BlogPostLayout = ({ data }) => {
 	const formattedDate = formatDate();
+	const checkedPostCategory = data.category ==='Outdoor-Living' ? 'Outdoor Living' : data.category
 
 
 	return (
@@ -19,7 +20,7 @@ const BlogPostLayout = ({ data }) => {
 				image={data.imageUrl}
 				mainImageCredit={data.mainImageCredit}
 				alt={data.slug.current}
-				category={data.category}
+				category={checkedPostCategory}
 				slug={data.slug.current}
 				mainOpening={data.mainOpening}
 			/>

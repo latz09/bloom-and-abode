@@ -14,6 +14,7 @@ const BlogCard = ({
 	slug,
 	
 }) => {
+	const checkedPostCategory = category ==='Outdoor-Living' ? 'Outdoor Living' : category
 	return (
 		<Link
 			href={`/blog/${slug}`}
@@ -47,7 +48,7 @@ const BlogCard = ({
 					</div>
 					<div className='grid gap-2 bg-primary lg:bg-light pb-6 lg:pb-0'>
 						<category className='mx-4 lg:mx-0 font-bold tracking-wider uppercase'>
-							{category}
+							{checkedPostCategory}
 						</category>
 						<h2 className='font-semibold text-xl mx-6 lg:mx-0'>{title}</h2>
 					</div>
