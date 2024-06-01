@@ -15,7 +15,7 @@ async function getFeaturedPost(category) {
 	return data;
 }
 
-const FeaturedBlog = async ({ category }) => {
+const FeaturedBlog = async ({ category, displayCategory }) => {
 	
 	const featuredPost = await getFeaturedPost(category);
 	const { title, date, mainOpening, subOpening, imageUrl, slug } =
@@ -29,9 +29,9 @@ const FeaturedBlog = async ({ category }) => {
 		<div className='max-w-7xl mx-auto grid gap-12 lg:gap-20 pb-16 '>
 			<div>
 				<p
-					className={`${category === 'landing' ? 'hidden' : 'text-center uppercase mb-4'}`}
+					className={`${displayCategory === 'landing' ? 'hidden' : 'text-center uppercase mb-4'}`}
 				>
-					{category}
+					{displayCategory}
 				</p>
 				<Heading title='Featured Today' />
 			</div>

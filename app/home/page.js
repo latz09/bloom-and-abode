@@ -12,6 +12,7 @@ export const metadata = {
 
 const homePage = async () => {
 	const category = 'Home';
+	const categoryDisplayTitle = 'For the Home'
 	const query = FETCH_CATEGORY_OF_POSTS_QUERY
 	const data = await sanityClient.fetch(query, { category });
 	
@@ -19,7 +20,7 @@ const homePage = async () => {
 	return (
 		<CategoryPageWrapper className='max-w-7xl mx-auto grid gap-12 my-8'>
 			<div>
-				<FeaturedBlog category={category.toLocaleLowerCase()} />
+				<FeaturedBlog category={category.toLocaleLowerCase()} displayCategory={categoryDisplayTitle}/>
 				<BlogCardLayout data={data} />
 			</div>
 		</CategoryPageWrapper>
