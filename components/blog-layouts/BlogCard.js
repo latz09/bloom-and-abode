@@ -34,7 +34,7 @@ const BlogCard = ({
 								<Image
 									src={image ? urlFor(image).url() : backUpImage} // This will fetch the correct URL from Sanity
 									alt={title}
-									className='rounded-sm shadow shadow-primary/50 mx-auto'
+									className=' rounded-sm shadow shadow-primary/50 mx-auto'
 									height={550}
 									width={550}
 									priority={priority}
