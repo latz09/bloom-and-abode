@@ -40,7 +40,7 @@ const BlogCard = ({
 									priority={priority}
 								/>
 							
-							<div className='lg:hidden absolute -bottom-4 right-0  mr-10 text-lg  bg-dark/70 rounded-full text-light p-3 shadow-lg shadow-dark/30 z-50'>
+							<div className='lg:hidden absolute -bottom-4 right-0  mr-10 text-lg  bg-dark/70 rounded-full text-light p-3 shadow-lg shadow-dark/30 z-40'>
 								<FaLongArrowAltRight />
 							</div>
 							

@@ -69,7 +69,7 @@ const CloseModalButton = ({ closeMenu }) => {
 
 const TopHalf = ({ closeMenu }) => {
 	return (
-		<div className='grid gap-16'>
+		<div className='grid gap-16 '>
 			<NavLinks closeMenu={closeMenu} />
 			<div className='place-self-center'>
 				<Socials placement='footer' />
@@ -81,7 +81,7 @@ const TopHalf = ({ closeMenu }) => {
 const BottomHalf = ({ closeMenu }) => {
 	return (
 		<div className='flex flex-col place-items-center gap-12 py-8'>
-			{/* <EmailSubscribe /> */}
+			
 
 			<div className='grid place-items-center ' onClick={closeMenu}>
 				<Logo logoType='house' />

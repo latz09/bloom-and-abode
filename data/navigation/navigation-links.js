@@ -18,7 +18,7 @@ export const navigationLinks = [
     },
     {
         title: "Shop",
-        href: "/shop",
+        href: "/featured-on-instagram",
     },
     {
         title: "About",
