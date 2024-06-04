@@ -3,7 +3,8 @@ export const FETCH_INSTAGRAM_FEATURED_QUERY = `
   posts[] {
     "imageUrl": image.asset->url,
     title,
-    link
-  }
+    link,
+    date
+  } | order(date desc)
 }
 `;
