@@ -31,11 +31,11 @@ const Modal = ({ isOpen, image, title, onClose }) => {
 						className={`flex flex-col justify-between tracking-widest ${textColor} h-full `}
 					>
 						<div className='grid items-center h-full '>
-							<div className='m-6 mr-10 grid gap-2 '>
+							<div className='m-6 mr-10 grid pb-1 '>
 								<h3 className='text-4xl leading-[3rem] lg:text-6xl'>{title}</h3>
-								<span className='font-semibold'>LEARN MORE</span>
+								{/* <span className='font-semibold'>LEARN MORE</span> */}
 							</div>
-                            <div className='grid place-items-center py-2 bg-[#F1E9DE] text-dark text-xl tracking-widest  '>
+                            <div className='grid place-items-center py-[10px] bg-[#F1E9DE] text-dark text-xl tracking-widest  '>
 							www.BloomAndAbode.com
 						</div>
 						</div>
