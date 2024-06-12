@@ -17,7 +17,7 @@ const outdoorLivingPage = async () => {
 	const categoryDisplayTitle = 'Outdoor Living';
 	const query = FETCH_CATEGORY_OF_POSTS_QUERY ;
 	const data = await sanityClient.fetch(query, { category });
-	
+	console.log(data)
     
 	return (
 		<CategoryPageWrapper className='max-w-7xl mx-auto grid gap-12 my-8'>
