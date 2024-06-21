@@ -20,7 +20,7 @@ const outdoorLivingPage = async () => {
 	
     
 	return (
-		<CategoryPageWrapper className='max-w-7xl mx-auto grid  gap-12 my-8'>
+		<CategoryPageWrapper className='max-w-7xl mx-auto grid gap-12 my-8'>
 			<FeaturedBlog category={category.toLocaleLowerCase()} displayCategory={categoryDisplayTitle} />
 			<BlogCardLayout data={data} />
 		</CategoryPageWrapper>
